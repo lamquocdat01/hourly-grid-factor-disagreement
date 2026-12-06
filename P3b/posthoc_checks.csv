@@ -1,0 +1,5 @@
+# POST HOC (added after review) - descriptive; does not change PREREG P2 results. O15 P3b Viec 2
+check,n,n_unmatched,max_abs_dev,pass_1e-10
+"CS orig core vs P1 e3 + P2 conf_e3 (bdg2, 10 %/10 %)",594,0,0,True
+CS orig core vs P2 h1_a.csv,10,0,0,True
+CS orig core vs P2 h1_b_years.csv,148,0,0,True

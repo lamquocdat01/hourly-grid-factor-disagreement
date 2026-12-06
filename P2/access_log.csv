@@ -1,0 +1,257 @@
+datetime_ict,action,path,note
+2026-12-04 15:18:44,download_start,_data/O15/results_2023.zip,https://zenodo.org/records/22052851/files/results_2023.zip?download=1
+2026-12-04 15:18:50,download_start,_data/O15/EIA930_BALANCE_2023_Jan_Jun.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jan_Jun.csv
+2026-12-04 15:18:52,download_end,_data/O15/EIA930_BALANCE_2023_Jan_Jun.csv,http 200 
+2026-12-04 15:18:54,download_start,_data/O15/EIA930_BALANCE_2023_Jul_Dec.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jul_Dec.csv
+2026-12-04 15:18:56,download_end,_data/O15/EIA930_BALANCE_2023_Jul_Dec.csv,http 200 
+2026-12-04 15:19:12,download_start,_data/O15/egrid2023_data_rev2.xlsx,https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx
+2026-12-04 15:19:14,download_end,_data/O15/egrid2023_data_rev2.xlsx,http 200 
+2026-12-04 15:19:40,download_start,_data/O15/CISO.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/CISO.xlsx
+2026-12-04 15:19:45,download_end,_data/O15/CISO.xlsx,http 200 
+2026-12-04 15:19:55,open,_data/O15/s7_raw/CISO.xlsx,S7 inspect sheet names/columns
+2026-12-04 15:20:02,open,_data/O15/s7_raw/CISO.xlsx,S7 inspect sheet names/columns
+2026-12-04 15:21:01,open,_data/O15/s7_raw/CISO.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:21:09,deleted,_data/O15/s7_raw/CISO.xlsx,raw xlsx removed after extraction
+2026-12-04 15:21:09,download_start,_data/O15/s7_raw/ERCO.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/ERCO.xlsx
+2026-12-04 15:21:13,download_end,_data/O15/s7_raw/ERCO.xlsx,http 200 
+2026-12-04 15:21:15,open,_data/O15/s7_raw/ERCO.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:21:22,deleted,_data/O15/s7_raw/ERCO.xlsx,raw xlsx removed after extraction
+2026-12-04 15:21:22,download_start,_data/O15/s7_raw/PJM.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/PJM.xlsx
+2026-12-04 15:21:26,open,_data/O15/EIA930_BALANCE_2023_Jan_Jun.csv,header only
+2026-12-04 15:21:26,open,_data/O15/egrid2023_data_rev2.xlsx,sheet names + header
+2026-12-04 15:21:28,download_end,_data/O15/s7_raw/PJM.xlsx,http 200 
+2026-12-04 15:21:30,open,_data/O15/s7_raw/PJM.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:21:38,deleted,_data/O15/s7_raw/PJM.xlsx,raw xlsx removed after extraction
+2026-12-04 15:21:38,download_start,_data/O15/s7_raw/MISO.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/MISO.xlsx
+2026-12-04 15:21:55,download_end,_data/O15/s7_raw/MISO.xlsx,http 200 
+2026-12-04 15:21:57,open,_data/O15/s7_raw/MISO.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:22:05,deleted,_data/O15/s7_raw/MISO.xlsx,raw xlsx removed after extraction
+2026-12-04 15:22:05,download_start,_data/O15/s7_raw/NYIS.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/NYIS.xlsx
+2026-12-04 15:22:10,download_end,_data/O15/s7_raw/NYIS.xlsx,http 200 
+2026-12-04 15:22:12,open,_data/O15/s7_raw/NYIS.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:22:15,open,_data/O15/EIA930_BALANCE_2019_Jan_Jun.csv,unseen BA rows: Local/UTC time columns only (time zone rule)
+2026-12-04 15:22:15,open,_data/O15/EIA930_BALANCE_2019_Jul_Dec.csv,unseen BA rows: Local/UTC time columns only (time zone rule)
+2026-12-04 15:22:21,deleted,_data/O15/s7_raw/NYIS.xlsx,raw xlsx removed after extraction
+2026-12-04 15:22:21,download_start,_data/O15/s7_raw/ISNE.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/ISNE.xlsx
+2026-12-04 15:22:24,open,_data/O15/EIA930_BALANCE_2022_Jan_Jun.csv,"build year 2022, 10 BAs"
+2026-12-04 15:22:24,open,_data/O15/EIA930_BALANCE_2022_Jul_Dec.csv,"build year 2022, 10 BAs"
+2026-12-04 15:22:24,open,_data/O15/egrid2022_data.xlsx,"build year 2022, 10 BAs"
+2026-12-04 15:22:24,open,_data/O15/results_2022.zip,"build year 2022, 10 BAs"
+2026-12-04 15:22:26,download_end,_data/O15/s7_raw/ISNE.xlsx,http 200 
+2026-12-04 15:22:28,open,_data/O15/s7_raw/ISNE.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:22:37,deleted,_data/O15/s7_raw/ISNE.xlsx,raw xlsx removed after extraction
+2026-12-04 15:22:37,download_start,_data/O15/s7_raw/SWPP.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SWPP.xlsx
+2026-12-04 15:22:43,download_end,_data/O15/s7_raw/SWPP.xlsx,http 200 
+2026-12-04 15:22:45,open,_data/O15/s7_raw/SWPP.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:22:50,open,_data/O15/EIA930_BALANCE_2019_Jan_Jun.csv,"build year 2019, 42 BAs"
+2026-12-04 15:22:50,open,_data/O15/EIA930_BALANCE_2019_Jul_Dec.csv,"build year 2019, 42 BAs"
+2026-12-04 15:22:50,open,_data/O15/egrid2019_data.xlsx,"build year 2019, 42 BAs"
+2026-12-04 15:22:50,open,_data/O15/results_2019.zip,"build year 2019, 42 BAs"
+2026-12-04 15:22:56,deleted,_data/O15/s7_raw/SWPP.xlsx,raw xlsx removed after extraction
+2026-12-04 15:22:56,download_start,_data/O15/s7_raw/BPAT.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/BPAT.xlsx
+2026-12-04 15:23:21,download_end,_data/O15/s7_raw/BPAT.xlsx,http 200 
+2026-12-04 15:23:23,open,_data/O15/EIA930_BALANCE_2020_Jan_Jun.csv,"build year 2020, 42 BAs"
+2026-12-04 15:23:23,open,_data/O15/EIA930_BALANCE_2020_Jul_Dec.csv,"build year 2020, 42 BAs"
+2026-12-04 15:23:23,open,_data/O15/egrid2020_data_v2.xlsx,"build year 2020, 42 BAs"
+2026-12-04 15:23:23,open,_data/O15/results_2020.zip,"build year 2020, 42 BAs"
+2026-12-04 15:23:23,open,_data/O15/s7_raw/BPAT.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:23:33,deleted,_data/O15/s7_raw/BPAT.xlsx,raw xlsx removed after extraction
+2026-12-04 15:23:33,download_start,_data/O15/s7_raw/LDWP.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/LDWP.xlsx
+2026-12-04 15:23:45,download_end,_data/O15/s7_raw/LDWP.xlsx,http 200 
+2026-12-04 15:23:47,open,_data/O15/s7_raw/LDWP.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:23:56,deleted,_data/O15/s7_raw/LDWP.xlsx,raw xlsx removed after extraction
+2026-12-04 15:23:56,download_start,_data/O15/s7_raw/PACE.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/PACE.xlsx
+2026-12-04 15:23:59,open,_data/O15/EIA930_BALANCE_2021_Jan_Jun.csv,"build year 2021, 42 BAs"
+2026-12-04 15:23:59,open,_data/O15/EIA930_BALANCE_2021_Jul_Dec.csv,"build year 2021, 42 BAs"
+2026-12-04 15:23:59,open,_data/O15/egrid2021_data.xlsx,"build year 2021, 42 BAs"
+2026-12-04 15:23:59,open,_data/O15/results_2021.zip,"build year 2021, 42 BAs"
+2026-12-04 15:24:07,download_end,_data/O15/s7_raw/PACE.xlsx,http 200 
+2026-12-04 15:24:09,open,_data/O15/s7_raw/PACE.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:24:18,deleted,_data/O15/s7_raw/PACE.xlsx,raw xlsx removed after extraction
+2026-12-04 15:24:18,download_start,_data/O15/s7_raw/AECI.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/AECI.xlsx
+2026-12-04 15:24:23,download_end,_data/O15/s7_raw/AECI.xlsx,http 200 
+2026-12-04 15:24:25,open,_data/O15/s7_raw/AECI.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:24:33,deleted,_data/O15/s7_raw/AECI.xlsx,raw xlsx removed after extraction
+2026-12-04 15:24:33,download_start,_data/O15/s7_raw/AVA.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/AVA.xlsx
+2026-12-04 15:24:35,open,_data/O15/EIA930_BALANCE_2022_Jan_Jun.csv,"build year 2022, 42 BAs"
+2026-12-04 15:24:35,open,_data/O15/EIA930_BALANCE_2022_Jul_Dec.csv,"build year 2022, 42 BAs"
+2026-12-04 15:24:35,open,_data/O15/egrid2022_data.xlsx,"build year 2022, 42 BAs"
+2026-12-04 15:24:35,open,_data/O15/results_2022.zip,"build year 2022, 42 BAs"
+2026-12-04 15:24:46,download_end,_data/O15/s7_raw/AVA.xlsx,http 200 
+2026-12-04 15:24:48,open,_data/O15/s7_raw/AVA.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:24:59,deleted,_data/O15/s7_raw/AVA.xlsx,raw xlsx removed after extraction
+2026-12-04 15:24:59,download_start,_data/O15/s7_raw/AZPS.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/AZPS.xlsx
+2026-12-04 15:25:04,download_end,_data/O15/s7_raw/AZPS.xlsx,http 200 
+2026-12-04 15:25:06,open,_data/O15/s7_raw/AZPS.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:25:21,deleted,_data/O15/s7_raw/AZPS.xlsx,raw xlsx removed after extraction
+2026-12-04 15:25:21,download_start,_data/O15/s7_raw/BANC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/BANC.xlsx
+2026-12-04 15:25:24,download_end,_data/O15/s7_raw/BANC.xlsx,http 200 
+2026-12-04 15:25:26,open,_data/O15/s7_raw/BANC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:25:34,deleted,_data/O15/s7_raw/BANC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:25:34,download_start,_data/O15/s7_raw/CHPD.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/CHPD.xlsx
+2026-12-04 15:25:40,download_end,_data/O15/s7_raw/CHPD.xlsx,http 200 
+2026-12-04 15:25:42,open,_data/O15/s7_raw/CHPD.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:25:50,deleted,_data/O15/s7_raw/CHPD.xlsx,raw xlsx removed after extraction
+2026-12-04 15:25:50,download_start,_data/O15/s7_raw/CPLE.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/CPLE.xlsx
+2026-12-04 15:25:54,download_end,_data/O15/s7_raw/CPLE.xlsx,http 200 
+2026-12-04 15:25:56,open,_data/O15/s7_raw/CPLE.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:26:05,deleted,_data/O15/s7_raw/CPLE.xlsx,raw xlsx removed after extraction
+2026-12-04 15:26:05,download_start,_data/O15/s7_raw/CPLW.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/CPLW.xlsx
+2026-12-04 15:26:14,download_end,_data/O15/s7_raw/CPLW.xlsx,http 200 
+2026-12-04 15:26:16,open,_data/O15/s7_raw/CPLW.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:26:25,deleted,_data/O15/s7_raw/CPLW.xlsx,raw xlsx removed after extraction
+2026-12-04 15:26:25,download_start,_data/O15/s7_raw/DOPD.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/DOPD.xlsx
+2026-12-04 15:26:29,download_end,_data/O15/s7_raw/DOPD.xlsx,http 200 
+2026-12-04 15:26:31,open,_data/O15/s7_raw/DOPD.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:26:41,deleted,_data/O15/s7_raw/DOPD.xlsx,raw xlsx removed after extraction
+2026-12-04 15:26:41,download_start,_data/O15/s7_raw/DUK.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/DUK.xlsx
+2026-12-04 15:26:45,download_end,_data/O15/s7_raw/DUK.xlsx,http 200 
+2026-12-04 15:26:47,open,_data/O15/s7_raw/DUK.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:26:57,deleted,_data/O15/s7_raw/DUK.xlsx,raw xlsx removed after extraction
+2026-12-04 15:26:57,download_start,_data/O15/s7_raw/EPE.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/EPE.xlsx
+2026-12-04 15:27:04,download_end,_data/O15/s7_raw/EPE.xlsx,http 200 
+2026-12-04 15:27:06,open,_data/O15/s7_raw/EPE.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:27:15,deleted,_data/O15/s7_raw/EPE.xlsx,raw xlsx removed after extraction
+2026-12-04 15:27:15,download_start,_data/O15/s7_raw/FMPP.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/FMPP.xlsx
+2026-12-04 15:27:25,download_end,_data/O15/s7_raw/FMPP.xlsx,http 200 
+2026-12-04 15:27:27,open,_data/O15/s7_raw/FMPP.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:27:35,deleted,_data/O15/s7_raw/FMPP.xlsx,raw xlsx removed after extraction
+2026-12-04 15:27:35,download_start,_data/O15/s7_raw/FPC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/FPC.xlsx
+2026-12-04 15:27:46,download_end,_data/O15/s7_raw/FPC.xlsx,http 200 
+2026-12-04 15:27:48,open,_data/O15/s7_raw/FPC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:27:56,deleted,_data/O15/s7_raw/FPC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:27:56,download_start,_data/O15/s7_raw/FPL.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/FPL.xlsx
+2026-12-04 15:28:00,download_end,_data/O15/s7_raw/FPL.xlsx,http 200 
+2026-12-04 15:28:02,open,_data/O15/s7_raw/FPL.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:28:10,deleted,_data/O15/s7_raw/FPL.xlsx,raw xlsx removed after extraction
+2026-12-04 15:28:10,download_start,_data/O15/s7_raw/GCPD.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/GCPD.xlsx
+2026-12-04 15:28:13,download_end,_data/O15/s7_raw/GCPD.xlsx,http 200 
+2026-12-04 15:28:15,open,_data/O15/s7_raw/GCPD.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:28:22,deleted,_data/O15/s7_raw/GCPD.xlsx,raw xlsx removed after extraction
+2026-12-04 15:28:22,download_start,_data/O15/s7_raw/GVL.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/GVL.xlsx
+2026-12-04 15:28:24,download_end,_data/O15/s7_raw/GVL.xlsx,http 200 
+2026-12-04 15:28:26,open,_data/O15/s7_raw/GVL.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:28:33,deleted,_data/O15/s7_raw/GVL.xlsx,raw xlsx removed after extraction
+2026-12-04 15:28:33,download_start,_data/O15/s7_raw/HST.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/HST.xlsx
+2026-12-04 15:28:35,download_end,_data/O15/s7_raw/HST.xlsx,http 200 
+2026-12-04 15:28:37,open,_data/O15/s7_raw/HST.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:28:41,download_end,_data/O15/results_2023.zip,http 200 md5 61874c65f71bfd3c4d63cbac7822fa82 OK try 1
+2026-12-04 15:28:44,deleted,_data/O15/s7_raw/HST.xlsx,raw xlsx removed after extraction
+2026-12-04 15:28:44,download_start,_data/O15/s7_raw/IID.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/IID.xlsx
+2026-12-04 15:28:50,download_end,_data/O15/s7_raw/IID.xlsx,http 200 
+2026-12-04 15:28:52,open,_data/O15/s7_raw/IID.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:29:03,deleted,_data/O15/s7_raw/IID.xlsx,raw xlsx removed after extraction
+2026-12-04 15:29:03,download_start,_data/O15/s7_raw/IPCO.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/IPCO.xlsx
+2026-12-04 15:29:06,download_end,_data/O15/s7_raw/IPCO.xlsx,http 200 
+2026-12-04 15:29:08,open,_data/O15/s7_raw/IPCO.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:29:17,deleted,_data/O15/s7_raw/IPCO.xlsx,raw xlsx removed after extraction
+2026-12-04 15:29:17,download_start,_data/O15/s7_raw/JEA.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/JEA.xlsx
+2026-12-04 15:29:25,download_end,_data/O15/s7_raw/JEA.xlsx,http 200 
+2026-12-04 15:29:27,open,_data/O15/s7_raw/JEA.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:29:36,deleted,_data/O15/s7_raw/JEA.xlsx,raw xlsx removed after extraction
+2026-12-04 15:29:36,download_start,_data/O15/s7_raw/LGEE.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/LGEE.xlsx
+2026-12-04 15:29:50,download_end,_data/O15/s7_raw/LGEE.xlsx,http 200 
+2026-12-04 15:29:52,open,_data/O15/s7_raw/LGEE.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:29:58,deleted,_data/O15/s7_raw/LGEE.xlsx,raw xlsx removed after extraction
+2026-12-04 15:29:58,download_start,_data/O15/s7_raw/NEVP.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/NEVP.xlsx
+2026-12-04 15:30:01,open,_data/O15/EIA930_BALANCE_2023_Jan_Jun.csv,"build year 2023, 52 BAs"
+2026-12-04 15:30:01,open,_data/O15/EIA930_BALANCE_2023_Jul_Dec.csv,"build year 2023, 52 BAs"
+2026-12-04 15:30:01,open,_data/O15/egrid2023_data_rev2.xlsx,"build year 2023, 52 BAs"
+2026-12-04 15:30:01,open,_data/O15/results_2023.zip,"build year 2023, 52 BAs"
+2026-12-04 15:30:02,download_end,_data/O15/s7_raw/NEVP.xlsx,http 200 
+2026-12-04 15:30:04,open,_data/O15/s7_raw/NEVP.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:30:15,deleted,_data/O15/s7_raw/NEVP.xlsx,raw xlsx removed after extraction
+2026-12-04 15:30:15,download_start,_data/O15/s7_raw/NWMT.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/NWMT.xlsx
+2026-12-04 15:30:31,download_end,_data/O15/s7_raw/NWMT.xlsx,http 200 
+2026-12-04 15:30:33,open,_data/O15/s7_raw/NWMT.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:30:49,deleted,_data/O15/s7_raw/NWMT.xlsx,raw xlsx removed after extraction
+2026-12-04 15:30:49,download_start,_data/O15/s7_raw/PACW.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/PACW.xlsx
+2026-12-04 15:30:57,download_end,_data/O15/s7_raw/PACW.xlsx,http 200 
+2026-12-04 15:30:59,open,_data/O15/s7_raw/PACW.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:31:15,deleted,_data/O15/s7_raw/PACW.xlsx,raw xlsx removed after extraction
+2026-12-04 15:31:15,download_start,_data/O15/s7_raw/PGE.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/PGE.xlsx
+2026-12-04 15:31:26,download_end,_data/O15/s7_raw/PGE.xlsx,http 200 
+2026-12-04 15:31:28,open,_data/O15/s7_raw/PGE.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:31:41,deleted,_data/O15/s7_raw/PGE.xlsx,raw xlsx removed after extraction
+2026-12-04 15:31:41,download_start,_data/O15/s7_raw/PNM.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/PNM.xlsx
+2026-12-04 15:31:45,download_end,_data/O15/s7_raw/PNM.xlsx,http 200 
+2026-12-04 15:31:47,open,_data/O15/s7_raw/PNM.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:32:02,deleted,_data/O15/s7_raw/PNM.xlsx,raw xlsx removed after extraction
+2026-12-04 15:32:02,download_start,_data/O15/s7_raw/PSCO.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/PSCO.xlsx
+2026-12-04 15:32:06,download_end,_data/O15/s7_raw/PSCO.xlsx,http 200 
+2026-12-04 15:32:08,open,_data/O15/s7_raw/PSCO.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:32:18,deleted,_data/O15/s7_raw/PSCO.xlsx,raw xlsx removed after extraction
+2026-12-04 15:32:18,download_start,_data/O15/s7_raw/PSEI.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/PSEI.xlsx
+2026-12-04 15:32:28,download_end,_data/O15/s7_raw/PSEI.xlsx,http 200 
+2026-12-04 15:32:30,open,_data/O15/s7_raw/PSEI.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:32:40,deleted,_data/O15/s7_raw/PSEI.xlsx,raw xlsx removed after extraction
+2026-12-04 15:32:40,download_start,_data/O15/s7_raw/SC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SC.xlsx
+2026-12-04 15:32:54,download_end,_data/O15/s7_raw/SC.xlsx,http 200 
+2026-12-04 15:32:56,open,_data/O15/s7_raw/SC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:33:12,deleted,_data/O15/s7_raw/SC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:33:12,download_start,_data/O15/s7_raw/SCEG.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SCEG.xlsx
+2026-12-04 15:33:15,download_end,_data/O15/s7_raw/SCEG.xlsx,http 200 
+2026-12-04 15:33:17,open,_data/O15/s7_raw/SCEG.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:33:29,deleted,_data/O15/s7_raw/SCEG.xlsx,raw xlsx removed after extraction
+2026-12-04 15:33:29,download_start,_data/O15/s7_raw/SCL.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SCL.xlsx
+2026-12-04 15:33:34,download_end,_data/O15/s7_raw/SCL.xlsx,http 200 
+2026-12-04 15:33:36,open,_data/O15/s7_raw/SCL.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:33:47,deleted,_data/O15/s7_raw/SCL.xlsx,raw xlsx removed after extraction
+2026-12-04 15:33:47,download_start,_data/O15/s7_raw/SEC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SEC.xlsx
+2026-12-04 15:33:59,download_end,_data/O15/s7_raw/SEC.xlsx,http 200 
+2026-12-04 15:34:01,open,_data/O15/s7_raw/SEC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:34:14,deleted,_data/O15/s7_raw/SEC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:34:14,download_start,_data/O15/s7_raw/SOCO.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SOCO.xlsx
+2026-12-04 15:34:32,download_end,_data/O15/s7_raw/SOCO.xlsx,http 200 
+2026-12-04 15:34:34,open,_data/O15/s7_raw/SOCO.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:34:48,deleted,_data/O15/s7_raw/SOCO.xlsx,raw xlsx removed after extraction
+2026-12-04 15:34:48,download_start,_data/O15/s7_raw/SPA.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SPA.xlsx
+2026-12-04 15:35:01,download_end,_data/O15/s7_raw/SPA.xlsx,http 200 
+2026-12-04 15:35:03,open,_data/O15/s7_raw/SPA.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:35:15,deleted,_data/O15/s7_raw/SPA.xlsx,raw xlsx removed after extraction
+2026-12-04 15:35:15,download_start,_data/O15/s7_raw/SRP.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/SRP.xlsx
+2026-12-04 15:35:24,download_end,_data/O15/s7_raw/SRP.xlsx,http 200 
+2026-12-04 15:35:26,open,_data/O15/s7_raw/SRP.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:35:39,deleted,_data/O15/s7_raw/SRP.xlsx,raw xlsx removed after extraction
+2026-12-04 15:35:39,download_start,_data/O15/s7_raw/TAL.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/TAL.xlsx
+2026-12-04 15:35:47,download_end,_data/O15/s7_raw/TAL.xlsx,http 200 
+2026-12-04 15:35:49,open,_data/O15/s7_raw/TAL.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:35:59,deleted,_data/O15/s7_raw/TAL.xlsx,raw xlsx removed after extraction
+2026-12-04 15:35:59,download_start,_data/O15/s7_raw/TEC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/TEC.xlsx
+2026-12-04 15:36:18,download_end,_data/O15/s7_raw/TEC.xlsx,http 200 
+2026-12-04 15:36:20,open,_data/O15/s7_raw/TEC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:36:33,deleted,_data/O15/s7_raw/TEC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:36:33,download_start,_data/O15/s7_raw/TEPC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/TEPC.xlsx
+2026-12-04 15:36:41,download_end,_data/O15/s7_raw/TEPC.xlsx,http 200 
+2026-12-04 15:36:43,open,_data/O15/s7_raw/TEPC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:36:54,deleted,_data/O15/s7_raw/TEPC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:36:54,download_start,_data/O15/s7_raw/TIDC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/TIDC.xlsx
+2026-12-04 15:37:04,download_end,_data/O15/s7_raw/TIDC.xlsx,http 200 
+2026-12-04 15:37:06,open,_data/O15/s7_raw/TIDC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:37:16,deleted,_data/O15/s7_raw/TIDC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:37:16,download_start,_data/O15/s7_raw/TPWR.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/TPWR.xlsx
+2026-12-04 15:37:23,download_end,_data/O15/s7_raw/TPWR.xlsx,http 200 
+2026-12-04 15:37:25,open,_data/O15/s7_raw/TPWR.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:37:34,deleted,_data/O15/s7_raw/TPWR.xlsx,raw xlsx removed after extraction
+2026-12-04 15:37:34,download_start,_data/O15/s7_raw/TVA.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/TVA.xlsx
+2026-12-04 15:37:40,download_end,_data/O15/s7_raw/TVA.xlsx,http 200 
+2026-12-04 15:37:42,open,_data/O15/s7_raw/TVA.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:37:53,deleted,_data/O15/s7_raw/TVA.xlsx,raw xlsx removed after extraction
+2026-12-04 15:37:53,download_start,_data/O15/s7_raw/WACM.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/WACM.xlsx
+2026-12-04 15:38:10,download_end,_data/O15/s7_raw/WACM.xlsx,http 200 
+2026-12-04 15:38:12,open,_data/O15/s7_raw/WACM.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:38:22,deleted,_data/O15/s7_raw/WACM.xlsx,raw xlsx removed after extraction
+2026-12-04 15:38:22,download_start,_data/O15/s7_raw/WALC.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/WALC.xlsx
+2026-12-04 15:38:31,download_end,_data/O15/s7_raw/WALC.xlsx,http 200 
+2026-12-04 15:38:33,open,_data/O15/s7_raw/WALC.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:38:50,deleted,_data/O15/s7_raw/WALC.xlsx,raw xlsx removed after extraction
+2026-12-04 15:38:50,download_start,_data/O15/s7_raw/WAUW.xlsx,https://www.eia.gov/electricity/gridmonitor/knownissues/xls/WAUW.xlsx
+2026-12-04 15:38:52,download_end,_data/O15/s7_raw/WAUW.xlsx,http 200 
+2026-12-04 15:38:54,open,_data/O15/s7_raw/WAUW.xlsx,S7 hourly sheet; keep 2019-2023 only
+2026-12-04 15:39:04,deleted,_data/O15/s7_raw/WAUW.xlsx,raw xlsx removed after extraction
+2026-12-04 15:39:19,deleted,_data/O15/s7_raw/SWPP.xlsx,leftover raw xlsx removed by hand (first delete did not take effect)
+2026-12-04 15:59:53,open,_data/O15/results_2019.zip,S7 compare: CO2 (not CO2e) columns
+2026-12-04 16:01:08,open,_data/O15/results_2020.zip,S7 compare: CO2 (not CO2e) columns
+2026-12-04 16:02:04,open,_data/O15/results_2021.zip,S7 compare: CO2 (not CO2e) columns
+2026-12-04 16:03:02,open,_data/O15/results_2022.zip,S7 compare: CO2 (not CO2e) columns
+2026-12-04 16:04:00,open,_data/O15/results_2023.zip,S7 compare: CO2 (not CO2e) columns

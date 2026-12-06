@@ -1,0 +1,5 @@
+check,value,n_unmatched_rows,nan_pattern_mismatch
+"factors_2022_p2_vs_p1_maxabs (S1,S2,S3r,S3o,S2e,S2a)",0.0,0,0
+oge_fuel_2022_p2_vs_p1_maxabs,0.0,0,0
+profiles_2022_p2_vs_p1_maxabs,0.0,0,0
+gate_2022_rel_diff_p2_vs_p1,0.0,0,0

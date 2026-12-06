@@ -1,0 +1,18 @@
+# POST HOC (added after review) - descriptive sensitivity; does not change PREREG P2 results (H1-H3). O15 P3c Viec 2
+item,value,note,n,lo,hi
+check: used convention vs P2 h1_a/h1_b_years CS (2/4/6 h),0,n = 20 BA-years; ok = True,,,
+"MISO used (civil, America/Chicago)",1,median CS 4h 0.2848,1,,
+"MISO alternative (EIA, Etc/GMT+5)",1,median CS 4h 0.3154,1,,
+"EPE used (EIA, America/Phoenix)",4,median CS 4h 0.3627,5,,
+"EPE alternative (civil, America/Denver)",4,median CS 4h 0.3917,5,,
+"PNM used (EIA, America/Phoenix)",4,median CS 4h 0.3232,4,,
+"PNM alternative (civil, America/Denver)",4,median CS 4h 0.3806,4,,
+"WACM used (EIA, America/Phoenix)",5,median CS 4h 0.8312,5,,
+"WACM alternative (civil, America/Denver)",5,median CS 4h 1.0095,5,,
+"IPCO used (EIA, America/Los_Angeles)",5,median CS 4h 2.0242,5,,
+"IPCO alternative (civil, America/Boise)",5,median CS 4h 2.0385,5,,
+BA-years whose pass status changes,0,none,,,
+H1(a) under civil time for every BA,8,,10,0.4901624715,0.9433178485
+H1(b) under civil time for every BA,29,,32,0.7578184527,0.9675984487
+H1(a) under EIA-930 convention for every BA,8,,10,0.4901624715,0.9433178485
+H1(b) under EIA-930 convention for every BA,29,,32,0.7578184527,0.9675984487

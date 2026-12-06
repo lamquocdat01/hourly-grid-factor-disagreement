@@ -1,0 +1,5 @@
+check,value,n_unmatched
+profiles_2022_equal_s0,0.0,0.0
+"factors_2022_equal_s0 (S1,S2,S3r,S3o; local-2022 hours)",0.0,0.0
+gate_2022_rel_diff_equal_s0,0.0,
+gate_2022_S3r_rel_equal_s0,5.1643355351016496e-06,

@@ -1,0 +1,15 @@
+# EXPLORATORY (kham pha) - P1 discovery set: 10 S0 BAs x local years 2019-2022; not confirmatory. Design: P1/DESIGN_P1_O15.md
+gate,subset,value,pass
+G1,all10,"adjL>=0.7: 3/3; adjT>=0.7: 3/3; |rho(L,T)|<0.5: 0/4",False
+G1,excl_BPAT_LDWP,"adjL>=0.7: 3/3; adjT>=0.7: 3/3; |rho(L,T)|<0.5: 0/4",False
+G2,main bdg2/10%/thr10,"7 BA: CISO,MISO,NYIS,ISNE,BPAT,LDWP,PACE | years-ok per BA: CISO:3;ERCO:1;PJM:2;MISO:4;NYIS:4;ISNE:4;SWPP:0;BPAT:4;LDWP:4;PACE:4",7
+Q7_review_rule,main bdg2/10%/thr10,not triggered,True
+G2,flat/10%/thr10,"7 BA: CISO,MISO,NYIS,ISNE,BPAT,LDWP,PACE | years-ok per BA: CISO:3;ERCO:1;PJM:2;MISO:4;NYIS:4;ISNE:4;SWPP:0;BPAT:4;LDWP:4;PACE:4",7
+Q7_review_rule,flat/10%/thr10,not triggered,True
+G2,bdg2/20%/thr10,"7 BA: CISO,MISO,NYIS,ISNE,BPAT,LDWP,PACE | years-ok per BA: CISO:3;ERCO:1;PJM:2;MISO:4;NYIS:4;ISNE:4;SWPP:0;BPAT:4;LDWP:4;PACE:4",7
+Q7_review_rule,bdg2/20%/thr10,not triggered,True
+G2,bdg2/10%/thr25,"6 BA: MISO,NYIS,ISNE,BPAT,LDWP,PACE | years-ok per BA: CISO:2;ERCO:0;PJM:2;MISO:4;NYIS:4;ISNE:4;SWPP:0;BPAT:4;LDWP:4;PACE:4",6
+Q7_review_rule,bdg2/10%/thr25,not triggered,True
+G3,all10,10/10 BA with median ES>=0.80 | CISO:0.966;ERCO:0.863;PJM:0.886;MISO:0.970;NYIS:0.964;ISNE:0.991;SWPP:0.986;BPAT:1.000;LDWP:0.991;PACE:0.999,True
+G3,excl_BPAT_LDWP,8/8 BA with median ES>=0.80 | CISO:0.966;ERCO:0.863;PJM:0.886;MISO:0.970;NYIS:0.964;ISNE:0.991;SWPP:0.986;PACE:0.999,True
+G4,all10,chua do (S7 not downloaded: EIA BA files contain 2023+; see P1/download_log.csv),n/a

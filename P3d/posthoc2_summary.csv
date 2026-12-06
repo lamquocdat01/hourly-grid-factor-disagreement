@@ -1,0 +1,52 @@
+# POST HOC (added after review R2b) - descriptive; does not change PREREG P2 results (H1-H3). O15 P3d Viec 2
+item,core,set,k,n,value,lo,hi,note
+2.1 H1 count,orig,a,8,10,0.8,0.4901624715,0.9433178485,
+2.1 H1 count,orig,b,29,32,0.90625,0.7578184527,0.9675984487,
+"2.1 median CS 4h, valid confirmation BA-years",orig,a+b,,158,0.6677069946,0.3374245611,1.182123333,
+2.1 H1 count,gen3,a,5,10,0.5,0.2365930905,0.7634069095,
+2.1 H1 count,gen3,b,26,32,0.8125,0.646908448,0.9111045531,
+"2.1 median CS 4h, valid confirmation BA-years",gen3,a+b,,158,0.4485461998,0.2491518592,0.9125624541,
+2.1 H1 count,gen2,a,4,10,0.4,0.1681803297,0.6873262303,
+2.1 H1 count,gen2,b,21,32,0.65625,0.4831108798,0.7958956208,
+"2.1 median CS 4h, valid confirmation BA-years",gen2,a+b,,158,0.4035183547,0.2093983764,0.7086523746,
+2.1 BA-years with gen3 CS < orig CS (4h),gen3,a+b,113,158,,,,
+2.2 H1 under option filter,meanabs,a,8,10,0.8,0.4901624715,0.9433178485,
+2.2 H1 under option filter,meanabs,b,29,32,0.90625,0.7578184527,0.9675984487,
+"2.2 median CS 4h, valid confirmation BA-years",meanabs,a+b,,158,0.6677069946,0.3374245611,1.182123333,
+2.2 BA-years (4h) with a profile without option,meanabs,a+b,0,158,,,,
+2.2 H1 under option filter,absmean,a,8,10,0.8,0.4901624715,0.9433178485,
+2.2 H1 under option filter,absmean,b,28,32,0.875,0.7193169452,0.9502986561,
+"2.2 median CS 4h, valid confirmation BA-years",absmean,a+b,,158,0.5846426882,0.3335143632,1.124172785,
+2.2 BA-years (4h) with a profile without option,absmean,a+b,0,158,,,,
+2.2 H1 under option filter,samesign,a,7,10,0.7,0.3967781475,0.8922087326,
+2.2 H1 under option filter,samesign,b,28,32,0.875,0.7193169452,0.9502986561,
+"2.2 median CS 4h, valid confirmation BA-years",samesign,a+b,,158,0.5297942542,0.3228077192,0.9194562956,
+2.2 BA-years (4h) with a profile without option,samesign,a+b,2,158,,,,
+2.3 BAs with median CS > 300% (4h),orig,discovery,0,10,,,,
+2.3 BAs with median same-sign share < 50%,orig,discovery,0,10,,,,
+2.3 lowest BA median same-sign share,orig,discovery,,10,0.9198717949,,,CISO
+2.3 BAs with median CS > 300% (4h),orig,a,0,10,,,,
+2.3 BAs with median same-sign share < 50%,orig,a,0,10,,,,
+2.3 lowest BA median same-sign share,orig,a,,10,0.7333333333,,,ISNE
+2.3 BAs with median CS > 300% (4h),orig,b,4,32,,,,"PGE, PSEI, SEC, TIDC"
+2.3 BAs with median same-sign share < 50%,orig,b,4,32,,,,"PGE, PSEI, SEC, TIDC"
+2.3 lowest BA median same-sign share,orig,b,,32,0.2,,,PGE
+2.3 median same-sign share in BAs with CS > 300%,orig,all,,4,0.2761904762,0.2,0.3571428571,"PGE, PSEI, SEC, TIDC"
+2.4 BA-years with S2 outside S1-S3r,orig,discovery,29,39,,,,
+2.4 BAs with S2 outside S1-S3r in most valid years,orig,discovery,6,10,,,,"CISO, ISNE, LDWP, MISO, PACE, SWPP"
+2.4 BA-years with S2 outside S1-S3r,orig,conf,89,158,,,,
+2.4 BAs with S2 outside S1-S3r in most valid years,orig,conf,22,42,,,,"AZPS, CISO, DUK, FMPP, ISNE, JEA, LDWP, MISO, NEVP, NWMT, PACW, PGE, PJM, PSCO, PSEI, SC, SCEG, SEC, SOCO, TEPC, TIDC, WACM"
+2.5 LGEE valid years (civil Eastern),orig,b,5,5,,,,2019: valid CS4h 3.043 pass True; 2020: valid CS4h 1.900 pass True; 2021: valid CS4h 1.944 pass True; 2022: valid CS4h 2.143 pass True; 2023: valid CS4h 3.856 pass True
+2.5 LGEE passing valid years,orig,b,5,5,2.143053183,,,H1(b) BA criterion: >= 3 passing of >= 3 valid years
+2.6 added BA-years with 0 zero core source(s),orig,b,12,8,1.060518168,0.2764770986,5.191617485,"GVL, IID, PACW, PNM, PSEI, SC, SRP, TEPC"
+"2.6 gen2 CS range, 0 zero source(s)",gen2,b,12,,,0.08002975468,3.20707478,
+2.6 added BA-years with 1 zero core source(s),orig,b,21,5,2.796451143,1.506070381,3.547044548,"CPLW, PACW, SCL, SPA, TPWR"
+"2.6 gen2 CS range, 1 zero source(s)",gen2,b,21,,,2,2,
+2.6 added BA-years with 2 zero core source(s),orig,b,19,4,3,3,3,"CHPD, DOPD, GCPD, WAUW"
+"2.6 gen2 CS range, 2 zero source(s)",gen2,b,19,,,,,
+2.6 added BA-years flagged few_options in P2 (all from S3o-mask error),orig,b,33,52,33,,,"CHPD, CPLW, DOPD, GCPD, SCL, TPWR, WAUW"
+2.7 CISO rows in abs_disagreement.csv,orig,all,,30,,,,"set,ba,year,load,block_h,AD_pctE_med,AD_pctE_q25,AD_pctE_q75,AD_kg_per_MWh_shifted_med,AD_kg_per_MWh_shifted_q25,AD_kg_per_MWh_shifted_q75,AD_kg_per_MWhyr_med,E_core_kg_per_MWhyr_med,CS_med_recomputed,benefit_best_pct_E
+discovery,CISO,2019,bdg2,2,0.007053,0.006931,0.007359,18.05,17.66,18.48,1.35,190.9,0.3952,0.04153
+discovery,CISO,2019,bdg2,4,0.008435,0.008146,0.00895,16.16,15.91,16.97,1.61,190.9,0.335,0.04577
+discovery,CISO,2019,bdg2,6,0.01061,0.01033,0.01082,20.26,19.96,20.47,2.023,190.9,0.4101,0.03641
+discovery,CISO,2019,flat,2,0.007083,0.007083,0.007083,18.17,18.17,18.17,1.362,192.2,0."

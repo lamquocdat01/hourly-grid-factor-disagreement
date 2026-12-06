@@ -1,0 +1,23 @@
+# POST HOC (added after review) - descriptive; does not change PREREG P2 results. O15 P3b Viec 2
+core,set,k,n,share,wilson_lo,wilson_hi,rule
+orig,discovery,7,10,0.7,0.3967781475,0.8922087326,P1 G2 (>= 3 of 4 years)
+orig,a,8,10,0.8,0.4901624715,0.9433178485,H1(a) rule
+orig,b,29,32,0.90625,0.7578184527,0.9675984487,H1(b) rule (>= 3 passing of >= 3 valid years)
+gen2,discovery,3,10,0.3,0.1077912674,0.6032218525,P1 G2 (>= 3 of 4 years)
+gen2,a,4,10,0.4,0.1681803297,0.6873262303,H1(a) rule
+gen2,b,21,32,0.65625,0.4831108798,0.7958956208,H1(b) rule (>= 3 passing of >= 3 valid years)
+gen3,discovery,3,10,0.3,0.1077912674,0.6032218525,P1 G2 (>= 3 of 4 years)
+gen3,a,5,10,0.5,0.2365930905,0.7634069095,H1(a) rule
+gen3,b,26,32,0.8125,0.646908448,0.9111045531,H1(b) rule (>= 3 passing of >= 3 valid years)
+orig,discovery,,40,,,,median CS_med (4 h) over BA-years = 0.3903181463; IQR 0.2224090767-0.5817260494
+orig,a,,10,,,,median CS_med (4 h) over BA-years = 0.3606983296; IQR 0.2812602973-0.543045208
+orig,b,,148,,,,median CS_med (4 h) over BA-years = 0.7167800769; IQR 0.3464305497-1.303997339
+gen2,discovery,,40,,,,median CS_med (4 h) over BA-years = 0.2086284251; IQR 0.1420005315-0.3840173095
+gen2,a,,10,,,,median CS_med (4 h) over BA-years = 0.2515008635; IQR 0.1551508433-0.3802321997
+gen2,b,,148,,,,median CS_med (4 h) over BA-years = 0.4162243159; IQR 0.2184298906-0.732364296
+gen3,discovery,,40,,,,median CS_med (4 h) over BA-years = 0.245483146; IQR 0.1663632762-0.4107490177
+gen3,a,,10,,,,median CS_med (4 h) over BA-years = 0.2813721765; IQR 0.1593760257-0.4244198499
+gen3,b,,148,,,,median CS_med (4 h) over BA-years = 0.4570931324; IQR 0.2503485545-0.9240761355
+gen2/orig,discovery,,40,,,,median ratio CS gen2/orig (4 h) = 0.743017229; share of BA-years with gen2 < orig = 0.925
+gen2/orig,a,,10,,,,median ratio CS gen2/orig (4 h) = 0.8356779852; share of BA-years with gen2 < orig = 0.9
+gen2/orig,b,,148,,,,median ratio CS gen2/orig (4 h) = 0.6960925027; share of BA-years with gen2 < orig = 0.8918918919

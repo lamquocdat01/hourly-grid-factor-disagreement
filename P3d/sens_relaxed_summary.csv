@@ -1,0 +1,33 @@
+# POST HOC (added after review) - descriptive sensitivity; does not change PREREG P2 results (H1-H3). O15 P3c Viec 1
+rule,metric,k,n,value,lo,hi,note
+original,H1(b) orig,29,32,0.90625,0.7578184527,0.9675984487,
+original,H1(b) gen2,21,32,0.65625,0.4831108798,0.7958956208,
+original,BA-years,148,32,,,,
+original,CS_med orig 4h,,148,0.7167800768,0.3464305497,1.303997339,
+original,AD % E 4h,,148,0.003539164473,0.0018949227,0.007181580567,
+original,AD kg/MWh shifted 4h,,148,12.65910726,8.734288615,20.86302166,
+relaxed,H1(b) orig,39,41,0.9512195122,0.8386102113,0.9865190546,
+relaxed,H1(b) gen2,27,41,0.6585365854,0.5054983652,0.7844119174,
+relaxed,BA-years,200,41,,,,
+relaxed,CS_med orig 4h,,200,0.8953880947,0.3962412137,2.649238917,
+relaxed,AD % E 4h,,200,0.004577027573,0.002255746731,0.01666456971,
+relaxed,AD kg/MWh shifted 4h,,200,12.97129256,8.587636167,20.98857478,
+relaxed,"added, low-mean BAs: BA-years",41,9,,,,
+relaxed,"added, low-mean BAs: CS_med orig 4h",,41,3,2.667379888,3,
+relaxed,"added, low-mean BAs: CS_med gen2 4h",,41,2,2,2,
+relaxed,"added, low-mean BAs: AD % E 4h",,41,0.04903959083,0.02684585528,0.09053141221,
+relaxed,"added, low-mean BAs: E core kg/MWh-yr",,41,28.08763771,10.32218651,151.120825,
+relaxed,"added, other BAs: BA-years",11,7,,,,
+relaxed,"added, other BAs: CS_med orig 4h",,11,0.8392604545,0.3793508354,1.85553202,
+relaxed,"added, other BAs: CS_med gen2 4h",,11,0.6972046467,0.3281296519,1.069730905,
+relaxed,"added, other BAs: AD % E 4h",,11,0.003378452792,0.002315079984,0.004349097221,
+relaxed,"added, other BAs: E core kg/MWh-yr",,11,435.6541392,242.4267657,469.5017717,
+relaxed,added by gate_fail,12,8,,,,GVL 2020;GVL 2021;GVL 2022;GVL 2023;IID 2021;PACW 2019;PNM 2022;PSEI 2020;SC 2020;SRP 2020;SRP 2022;TEPC 2020
+relaxed,added by low_mean,5,2,,,,PACW 2023;TPWR 2019;TPWR 2020;TPWR 2021;TPWR 2022
+relaxed,added by low_mean+gate_fail,35,8,,,,CHPD 2019;CHPD 2020;CHPD 2021;CHPD 2022;CHPD 2023;CPLW 2019;CPLW 2020;CPLW 2021;CPLW 2022;CPLW 2023;DOPD 2019;DOPD 2021;DOPD 2022;DOPD 2023;GCPD 2019;GCPD 2020;GCPD 2021;GCPD 2022;GCPD 2023;SCL 2019;SCL 2020;SCL 2021;SCL 2022;SCL 2023;SPA 2019;SPA 2020;SPA 2021;SPA 2022;SPA 2023;TPWR 2023;WAUW 2019;WAUW 2020;WAUW 2021;WAUW 2022;WAUW 2023
+relaxed_nonzero,H1(b) orig,31,33,0.9393939394,0.8039375519,0.9832191169,
+relaxed_nonzero,H1(b) gen2,23,33,0.696969697,0.5266186485,0.8262446858,
+relaxed_nonzero,BA-years,160,33,,,,
+relaxed_nonzero,CS_med orig 4h,,160,0.7519324397,0.3464305497,1.399220336,
+relaxed_nonzero,AD % E 4h,,160,0.003520925735,0.001896862128,0.006960703998,
+relaxed_nonzero,AD kg/MWh shifted 4h,,160,12.70767741,8.730002579,20.90968095,

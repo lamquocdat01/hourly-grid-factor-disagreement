@@ -1,0 +1,21 @@
+host,robots_url,robots_http,robots_rule_relevant,decision,url_fetched,http,bytes,dest,datetime_ict_approx
+zenodo.org,https://zenodo.org/robots.txt,200,"Disallow /api, /records/*/preview; Crawl-delay 10; /records/*/files not disallowed",ALLOWED,https://zenodo.org/records/22052851/files/results_2022.zip?download=1,200,1177330816,_data/O15/results_2022.zip,2026-12-03 16:52
+zenodo.org,(same),200,(same),ALLOWED,https://zenodo.org/records/22116142/files/s44498-026-00148-3.pdf?download=1,200,1837265,99 Ref/O15/Citterio_2026_Carbon-intensity-of-electricity-a-system.pdf,2026-12-03 17:00
+www.eia.gov,https://www.eia.gov/robots.txt,200,"Allow /; /electricity/ not disallowed",ALLOWED,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jan_Jun.csv,200,42567904,_data/O15/,2026-12-03 16:53
+www.eia.gov,(same),200,(same),ALLOWED,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jul_Dec.csv,200,42909865,_data/O15/,2026-12-03 16:53
+www.epa.gov,https://www.epa.gov/robots.txt,200,"/system/files/ not disallowed",ALLOWED,https://www.epa.gov/system/files/documents/2024-01/egrid2022_data.xlsx,200,15602850,_data/O15/,2026-12-03 16:53
+www.epa.gov,(same),200,(same),ALLOWED,https://www.epa.gov/system/files/documents/2024-01/egrid2022_technical_guide.pdf,200,2122672,_data/O15/,2026-12-03 16:53
+www.epa.gov,(same),200,(same),ALLOWED,https://www.epa.gov/system/files/other-files/2024-01/egrid2022_release_notes.txt,200,6424,_data/O15/,2026-12-03 16:53
+arxiv.org,https://arxiv.org/robots.txt,200,"Allow /pdf; Crawl-delay 15 (respected, 16 s)",ALLOWED,https://arxiv.org/pdf/2411.06560 ; 2308.06680 ; 2611.12056 ; 2611.20830,200,"1350330; 1080908; 2070666; 798257",99 Ref/O15/,2026-12-03 16:57-17:03
+pmc.ncbi.nlm.nih.gov,https://pmc.ncbi.nlm.nih.gov/robots.txt,200,"Allow /articles/",ALLOWED,https://pmc.ncbi.nlm.nih.gov/articles/PMC6926065/pdf/,200 (HTML 'Preparing to download' page; not a PDF),1817,deleted; not circumvented,2026-12-03 17:00
+pmc.ncbi.nlm.nih.gov,(same),200,(same),ALLOWED,https://pmc.ncbi.nlm.nih.gov/articles/PMC6926065/,200,163563,_data/O15/text/dechalendar_pmc.html,2026-12-03 17:00
+iopscience.iop.org,https://iopscience.iop.org/robots.txt,200,"User-agent: * Disallow: /",BLOCKED,(Miller 2023 ERL not fetched),,,MANUAL,2026-12-03
+link.springer.com,https://link.springer.com/robots.txt,200,"User-agent: * Disallow: /",BLOCKED,(Citterio taken from Zenodo copy instead),,,,2026-12-03
+ieeexplore.ieee.org,https://ieeexplore.ieee.org/robots.txt,420,unreadable,BLOCKED,(Sarhan 2023 not fetched),,,MANUAL,2026-12-03
+raw.githubusercontent.com,https://raw.githubusercontent.com/robots.txt,404,no robots,ALLOWED,OGE docs/*.md (7 files),200,,_data/O15/oge_docs/,2026-12-03 17:05
+api.github.com,(API),,,ALLOWED,repos/singularity-energy/open-grid-emissions tree; repos/jdechalendar/gridemissions,200,,,2026-12-03
+ghgprotocol.org,https://ghgprotocol.org/robots.txt,200,"/scope-2-guidance not disallowed",ALLOWED,https://ghgprotocol.org/scope-2-guidance ; /standards-and-guidance-under-development,200,,scratch only,2026-12-03 17:01
+www.electricitymaps.com,https://www.electricitymaps.com/robots.txt,200,Allow /,ALLOWED but server 403,https://www.electricitymaps.com/data-portal ; /terms-of-service,403,,MANUAL,2026-12-03 17:01
+gridemissions.jdechalendar.su.domains,https://gridemissions.jdechalendar.su.domains/robots.txt,000 (no response),,NOT REACHED,,,,MANUAL,2026-12-03 17:02
+api.openalex.org,https://api.openalex.org/robots.txt,200,Allow /,ALLOWED,12 search queries (s0/search_log.csv) with API key from .env (not logged),200,,s0/search_hits.csv,2026-12-03 17:10
+api.crossref.org,https://api.crossref.org/robots.txt,404,no robots,ALLOWED,works/10.1007/s44498-026-00148-3,200,,,2026-12-03 16:59

@@ -1,0 +1,8 @@
+# raw data are downloaded from their sources and never committed
+_data/
+*.parquet
+*.zip
+*.xlsx
+__pycache__/
+.env
+*/paper/

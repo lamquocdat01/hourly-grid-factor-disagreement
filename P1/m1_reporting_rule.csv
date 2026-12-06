@@ -1,0 +1,42 @@
+# EXPLORATORY (kham pha) - P1 discovery set: 10 S0 BAs x local years 2019-2022; not confirmatory. Design: P1/DESIGN_P1_O15.md
+ba,year,L,n_blocks_CS_ge25,level_high,timing_high,cell,cell_stable_4y
+BPAT,2019,1.118368015,3,True,True,both,True
+BPAT,2020,1.009571348,3,True,True,both,True
+BPAT,2021,1.02168777,3,True,True,both,True
+BPAT,2022,1.074247003,3,True,True,both,True
+CISO,2019,0.2251583242,3,True,True,both,False
+CISO,2020,0.09132285497,3,True,True,both,False
+CISO,2021,0.09258617715,2,True,True,both,False
+CISO,2022,0.1171669335,0,True,False,report range for Scope 2 total,False
+ERCO,2019,0.01319075161,0,False,False,one source suffices,False
+ERCO,2020,0.007266039215,0,False,False,one source suffices,False
+ERCO,2021,0.01434806917,1,False,False,one source suffices,False
+ERCO,2022,0.0190539081,2,False,True,report range for load-shift claims,False
+ISNE,2019,0.1816006926,3,True,True,both,True
+ISNE,2020,0.1461373721,3,True,True,both,True
+ISNE,2021,0.1270940756,3,True,True,both,True
+ISNE,2022,0.103983135,3,True,True,both,True
+LDWP,2019,0.1941273817,3,True,True,both,True
+LDWP,2020,0.3814062195,3,True,True,both,True
+LDWP,2021,0.3113954886,3,True,True,both,True
+LDWP,2022,0.3070627682,3,True,True,both,True
+MISO,2019,0.02992203399,3,False,True,report range for load-shift claims,True
+MISO,2020,0.03585684604,3,False,True,report range for load-shift claims,True
+MISO,2021,0.02449701679,3,False,True,report range for load-shift claims,True
+MISO,2022,0.02809660204,3,False,True,report range for load-shift claims,True
+NYIS,2019,0.07107141097,3,True,True,both,False
+NYIS,2020,0.02873667952,3,False,True,report range for load-shift claims,False
+NYIS,2021,0.03045643179,3,False,True,report range for load-shift claims,False
+NYIS,2022,0.03694020901,3,False,True,report range for load-shift claims,False
+PACE,2019,0.09373772912,3,True,True,both,True
+PACE,2020,0.1026046619,3,True,True,both,True
+PACE,2021,0.118015565,3,True,True,both,True
+PACE,2022,0.0763856335,3,True,True,both,True
+PJM,2019,0.03534998752,1,False,False,one source suffices,False
+PJM,2020,0.01977167987,0,False,False,one source suffices,False
+PJM,2021,0.007152537524,3,False,True,report range for load-shift claims,False
+PJM,2022,0.01886447603,3,False,True,report range for load-shift claims,False
+SWPP,2019,0.03516343053,0,False,False,one source suffices,True
+SWPP,2020,0.02046894335,0,False,False,one source suffices,True
+SWPP,2021,0.0105358561,0,False,False,one source suffices,True
+SWPP,2022,0.01596829717,0,False,False,one source suffices,True

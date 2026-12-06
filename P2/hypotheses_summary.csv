@@ -1,0 +1,14 @@
+# CONFIRMATORY (xac nhan) - P2: PREREG P2/PREREG_P2_O15.md (sha256 eb8461dd...). Sets: (a) 10 S0 BAs x 2023; (b) 43 unseen BAs x 2019-2023
+hypothesis,subset,threshold_verbatim,value,ci95_wilson,result
+H1(a),all10,>= 5/10 S0 BAs pass in 2023 (BA-year pass: CS_med >= 25 % on >= 2/3 block sizes; excluded = not pass),8/10 pass; valid 10; share of valid 0.800,"[0.490, 0.943]",ĐẠT
+H1(a),excl_BPAT_LDWP,descriptive (8 BAs; 4/8 shown for reference),6/8 pass; valid 8; share of valid 0.750,"[0.409, 0.929]",mô tả
+H1(b),unseen,>= 40 % of unseen BAs pass (BA pass: >= 3 passing years among valid 2019-2023; denominator: BAs with >= 3 valid years),29/32 = 0.906,"[0.758, 0.968]",ĐẠT
+H2,pooled (a)+(b),"R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in >= 80 % of valid BA-years with L < 50 % (decision on pooled)",97/133 = 0.729,"[0.648, 0.798]",TRƯỢT
+H2,(a),"R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in >= 80 % of valid BA-years with L < 50 % (decision on pooled)",8/9 = 0.889,"[0.565, 0.980]",mô tả
+H2,(b),"R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in >= 80 % of valid BA-years with L < 50 % (decision on pooled)",89/124 = 0.718,"[0.633, 0.789]",mô tả
+H2,pooled excl_BPAT_LDWP,"R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in >= 80 % of valid BA-years with L < 50 % (decision on pooled)",96/132 = 0.727,"[0.646, 0.796]",mô tả
+H3(i),pooled (a)+(b),ES (level) >= 0.8 in >= 80 % of BAs (median over valid confirmation years),42/42 = 1.000,,ĐẠT
+H3(ii),pooled (a)+(b),ES_T < 0.5 in >= 80 % of thermal BAs (median eGRID thermal share >= 60 %),4/26 = 0.154; unclassified 0,,TRƯỢT
+H3(i),excl_BPAT_LDWP,ES (level) >= 0.8 in >= 80 % of BAs (median over valid confirmation years),40/40 = 1.000,,mô tả
+H3(ii),excl_BPAT_LDWP,ES_T < 0.5 in >= 80 % of thermal BAs (median eGRID thermal share >= 60 %),4/25 = 0.160; unclassified 0,,mô tả
+H3,pooled (a)+(b),H3(i) and H3(ii),,,TRƯỢT

@@ -1,0 +1,4 @@
+# DESCRIPTIVE — added after P2, not pre-registered. O15 P3 Viec 2 (absolute disagreement of load-shifting claims)
+check,n,n_unmatched,max_abs_dev,pass_1e-10
+CS_recomputed_vs_P1_e3_and_P2_conf_e3 (rounded %.10g),1188,0,0,True
+CS_recomputed_vs_P2_h1_a (rounded %.10g),10,0,0,True

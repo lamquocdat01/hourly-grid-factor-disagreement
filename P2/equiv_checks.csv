@@ -1,0 +1,12 @@
+table,p1_file,rows_new,rows_old,rows_matched,n_numeric_cols,max_abs_dev,pass_1e-9
+e1,\P1\e1_level_timing.csv,40,40,40,23,0.0,True
+e2l,\P1\e2_decomp_level.csv,40,40,40,17,0.0,True
+e2t,\P1\e2_decomp_timing.csv,40,40,40,11,0.0,True
+e3,\P1\e3_claim_spread.csv,1440,1440,1440,12,0.0,True
+e3s,\P1\e3_secondary.csv,1440,1440,1440,12,0.0,True
+e3a,\P1\e3_archetypes.csv,720,720,720,9,0.0,True
+m1s4,\P1\m1_s4_baseline.csv,80,80,80,8,0.0,True
+a1,\P1b\a1_fixed_factor.csv,240,240,240,9,0.0,True
+dd,\P1b\a1_decomp_timing_d.csv,40,40,40,11,0.0,True
+b1,\P1b\b1_resolution.csv,240,240,240,5,0.0,True
+lv,\P1b\a1_level_check.csv,40,40,40,8,0.0,True

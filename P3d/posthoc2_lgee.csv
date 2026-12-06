@@ -1,0 +1,7 @@
+# POST HOC (added after review R2b) - descriptive; does not change PREREG P2 results (H1-H3). O15 P3d Viec 2
+ba,year,zone,hours_local_year,mean_S1,missing_share_S1,mean_S2,missing_share_S2,mean_S3r,missing_share_S3r,low_mean,missing_hours,gate_rel_diff,gate_fail,kept_opts_4h_med,few_options,excluded,CS_med_2h,CS_med_4h,CS_med_6h,pass_year,L
+LGEE,2019,America/New_York,8760,802.1609185,0,843.1693829,0,866.835641,0,False,False,0.0006832385806,False,30,False,False,2.634828926,3.043076273,2.74905167,True,0.07723381816
+LGEE,2020,America/New_York,8784,799.9698071,0,848.1097879,0,905.2610462,0.001821493625,False,False,0.0007633094697,False,30,False,False,1.906691183,1.89977025,1.559322307,True,0.1236842822
+LGEE,2021,America/New_York,8760,815.7510409,0,847.9289292,0,884.9938126,0.002283105023,False,False,-0.0001840803294,False,30,False,False,1.886931627,1.943999894,1.61547228,True,0.08146765929
+LGEE,2022,America/New_York,8760,803.1501299,0,846.6817366,0,873.055339,0,False,False,-0.000230100039,False,28,False,False,2.079067161,2.143053183,1.815890394,True,0.08312524904
+LGEE,2023,America/New_York,8760,772.8742668,0,848.3338314,0,917.4491089,0,False,False,-0.02053935457,False,30,False,False,2.83329168,3.856376744,2.546867399,True,0.1708480078

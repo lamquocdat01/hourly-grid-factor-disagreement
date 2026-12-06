@@ -1,0 +1,4 @@
+# POST HOC (added after review) - descriptive sensitivity; does not change PREREG P2 results (H1-H3). O15 P3c Viec 1
+check,n,max_abs_dev,ok
+"CS orig core, original rule vs P2 h1_b_years.csv (2/4/6 h), both stored as %.10g",148,0,True
+"H1(b) BA table, original rule vs P2 h1_b.csv",32,0,True

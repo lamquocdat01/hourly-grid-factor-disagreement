@@ -1,0 +1,9 @@
+year,plant_id_eia,plant_name_eia,ba_code,ba_code_physical,state,data_availability,retirement
+2019,3845,Transalta Centralia Generation,BPAT,BPAT,WA,cems_and_eia,
+2019,6481,Intermountain Power Project,LDWP,LDWP,UT,cems_and_eia,
+2020,3845,Transalta Centralia Generation,BPAT,BPAT,WA,cems_and_eia,
+2020,6481,Intermountain Power Project,LDWP,LDWP,UT,cems_and_eia,
+2021,3845,Transalta Centralia Generation,BPAT,BPAT,WA,cems_and_eia,
+2021,6481,Intermountain Power Project,LDWP,LDWP,UT,cems_and_eia,
+2022,3845,Transalta Centralia Generation,BPAT,BPAT,WA,cems_and_eia,
+2022,6481,Intermountain Power Project,LDWP,LDWP,UT,cems_and_eia,

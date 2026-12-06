@@ -1,0 +1,5 @@
+# EXPLORATORY (kham pha) - P1b discovery set: 10 S0 BAs x local years 2019-2022; not confirmatory. Design: P1b/DESIGN_P1b_O15.md
+gate,subset,value,pass
+A1,"all10 (4 h, raw, excl. level_check_fail)",0 BA:  | CISO:-0.097(n=4);ERCO:0.169(n=4);PJM:0.063(n=4);MISO:0.168(n=4);ISNE:-0.205(n=3);SWPP:0.350(n=3);BPAT:-0.040(n=4);LDWP:0.393(n=4);PACE:0.269(n=4),False
+A1,excl_BPAT_LDWP,0 BA: ,False
+B1,"all10 (4 h, bdg2)","6/10 stable: PJM,NYIS,SWPP,BPAT,LDWP,PACE | CV CISO:0.952;ERCO:1.047;PJM:0.115;MISO:1.065;NYIS:0.000;ISNE:0.592;SWPP:0.000;BPAT:0.379;LDWP:0.210;PACE:0.000",False

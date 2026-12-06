@@ -1,0 +1,160 @@
+# CONFIRMATORY (xac nhan) - P2: PREREG P2/PREREG_P2_O15.md (sha256 eb8461dd...). Sets: (a) 10 S0 BAs x 2023; (b) 43 unseen BAs x 2019-2023
+set,ba,year,L,n_blocks_CS_ge25,cell,cell_stable
+b,AECI,2019,0.1780377506,3,both,True
+b,AECI,2020,0.1574527321,3,both,True
+b,AECI,2021,0.1762150508,3,both,True
+b,AECI,2022,0.1537513755,3,both,True
+b,AECI,2023,0.11381049,3,both,True
+b,AVA,2019,0.3303039107,3,both,True
+b,AVA,2020,0.1410581339,3,both,True
+b,AVA,2021,0.2186342899,3,both,True
+b,AVA,2022,0.1761545843,3,both,True
+b,AVA,2023,0.245330848,3,both,True
+b,AZPS,2019,0.8960234805,3,both,True
+b,AZPS,2020,0.5241653683,3,both,True
+b,AZPS,2021,0.4761478812,3,both,True
+b,AZPS,2022,0.4804869823,3,both,True
+b,AZPS,2023,0.5123441933,3,both,True
+b,BANC,2019,0.3474724922,3,both,True
+b,BANC,2020,0.4783405219,3,both,True
+b,BANC,2021,0.3777205609,3,both,True
+b,BANC,2022,0.4696906722,3,both,True
+b,BANC,2023,0.1870681624,3,both,True
+a,BPAT,2023,1.132156066,3,both,True
+a,CISO,2023,0.09989998874,2,both,True
+b,CPLE,2019,0.26851275,3,both,False
+b,CPLE,2020,0.3121046317,2,both,False
+b,CPLE,2021,0.2871318992,3,both,False
+b,CPLE,2022,0.1855865263,0,report range for Scope 2 total,False
+b,CPLE,2023,0.227673854,0,report range for Scope 2 total,False
+b,DUK,2019,0.03639938988,3,report range for load-shift claims,False
+b,DUK,2020,0.0379469913,3,report range for load-shift claims,False
+b,DUK,2021,0.07654086118,3,both,False
+b,DUK,2022,0.2212758404,3,both,False
+b,DUK,2023,0.1801710943,3,both,False
+b,EPE,2019,0.289962848,2,both,False
+b,EPE,2020,0.2920934642,0,report range for Scope 2 total,False
+b,EPE,2021,0.2937133395,3,both,False
+b,EPE,2022,0.2752568031,3,both,False
+b,EPE,2023,0.2544518552,3,both,False
+a,ERCO,2023,0.0202939273,2,report range for load-shift claims,True
+b,FMPP,2019,0.2048699246,3,both,True
+b,FMPP,2020,0.2235276651,3,both,True
+b,FMPP,2021,0.2404167405,3,both,True
+b,FMPP,2022,0.2335734621,3,both,True
+b,FMPP,2023,0.2190783912,3,both,True
+b,FPC,2019,0.2221888888,3,both,False
+b,FPC,2020,0.1194324963,3,both,False
+b,FPC,2021,0.1316755412,3,both,False
+b,FPC,2022,0.1247643537,3,both,False
+b,FPC,2023,0.08535424655,1,report range for Scope 2 total,False
+b,FPL,2019,0.1940525689,3,both,True
+b,FPL,2020,0.1494548732,3,both,True
+b,FPL,2021,0.2062362642,3,both,True
+b,FPL,2023,0.2109240946,3,both,True
+b,IID,2019,0.6473692336,3,both,True
+b,IID,2020,0.6467494774,3,both,True
+b,IID,2022,0.4030473918,3,both,True
+b,IID,2023,0.3707985572,3,both,True
+b,IPCO,2019,1.475805677,3,both,True
+b,IPCO,2020,1.278542887,3,both,True
+b,IPCO,2021,1.316630459,3,both,True
+b,IPCO,2022,1.3857866,3,both,True
+b,IPCO,2023,1.22128645,3,both,True
+a,ISNE,2023,0.1068773111,3,both,True
+b,JEA,2019,0.1699624484,3,both,True
+b,JEA,2020,0.07623005945,3,both,True
+b,JEA,2021,0.1024287296,3,both,True
+b,JEA,2022,0.1207623285,3,both,True
+b,JEA,2023,0.1368618152,3,both,True
+a,LDWP,2023,0.2756360803,3,both,True
+a,MISO,2023,0.03486295107,3,report range for load-shift claims,True
+b,NEVP,2019,0.06482730371,0,report range for Scope 2 total,False
+b,NEVP,2020,0.005611558484,0,one source suffices,False
+b,NEVP,2021,0.03190039055,0,one source suffices,False
+b,NEVP,2022,0.02543281967,2,report range for load-shift claims,False
+b,NEVP,2023,0.03297751995,0,one source suffices,False
+b,NWMT,2019,0.07229255036,3,both,True
+b,NWMT,2020,0.1189430414,3,both,True
+b,NWMT,2021,0.09535532424,3,both,True
+b,NWMT,2022,0.08988443426,3,both,True
+b,NWMT,2023,0.07858878463,3,both,True
+a,NYIS,2023,0.06765079263,3,both,True
+a,PACE,2023,0.04960826757,0,one source suffices,True
+b,PACW,2020,1.725975131,3,both,True
+b,PACW,2021,1.55611914,3,both,True
+b,PACW,2022,0.75100107,3,both,True
+b,PGE,2019,0.5393726083,3,both,True
+b,PGE,2020,0.5684392434,3,both,True
+b,PGE,2021,0.4871316889,3,both,True
+b,PGE,2022,0.5380162284,3,both,True
+b,PGE,2023,0.3655316947,3,both,True
+a,PJM,2023,0.002838725944,3,report range for load-shift claims,True
+b,PNM,2019,0.03020283071,3,report range for load-shift claims,False
+b,PNM,2020,0.08571196057,3,both,False
+b,PNM,2021,0.1250800818,3,both,False
+b,PNM,2023,0.457400489,3,both,False
+b,PSCO,2019,0.3857812956,3,both,True
+b,PSCO,2020,0.2271839772,3,both,True
+b,PSCO,2021,0.3138872127,3,both,True
+b,PSCO,2022,0.2456241721,3,both,True
+b,PSCO,2023,0.2412359628,3,both,True
+b,PSEI,2019,0.7813589885,3,both,True
+b,PSEI,2021,0.5213239468,3,both,True
+b,PSEI,2022,0.5474577647,3,both,True
+b,PSEI,2023,0.3681181055,3,both,True
+b,SC,2019,0.2567065443,3,both,True
+b,SC,2021,0.2807334271,3,both,True
+b,SC,2022,0.2861070979,3,both,True
+b,SC,2023,0.2690174632,3,both,True
+b,SCEG,2019,0.02883199362,3,report range for load-shift claims,False
+b,SCEG,2020,0.03115009203,0,one source suffices,False
+b,SCEG,2021,0.08035417922,0,report range for Scope 2 total,False
+b,SCEG,2022,0.03283430448,1,one source suffices,False
+b,SCEG,2023,0.01030477387,1,one source suffices,False
+b,SEC,2019,0.3427338481,3,both,True
+b,SEC,2020,0.2632684446,3,both,True
+b,SEC,2021,0.2126700133,3,both,True
+b,SEC,2022,0.2626604019,3,both,True
+b,SEC,2023,0.1674970813,3,both,True
+b,SOCO,2019,0.02620514842,3,report range for load-shift claims,False
+b,SOCO,2020,0.0591545612,3,both,False
+b,SOCO,2021,0.06514968407,3,both,False
+b,SOCO,2022,0.06300873179,3,both,False
+b,SOCO,2023,0.0501968389,3,both,False
+b,SRP,2019,0.4254146597,3,both,False
+b,SRP,2021,0.2073833391,3,both,False
+b,SRP,2023,0.1892288908,0,report range for Scope 2 total,False
+a,SWPP,2023,0.03160526817,0,one source suffices,True
+b,TAL,2019,0.03007368764,3,report range for load-shift claims,False
+b,TAL,2021,0.02739455269,1,one source suffices,False
+b,TAL,2022,0.08863649211,3,both,False
+b,TAL,2023,0.03850903014,3,report range for load-shift claims,False
+b,TEC,2019,0.1292157058,3,both,False
+b,TEC,2020,0.1388786104,3,both,False
+b,TEC,2021,0.1968515995,3,both,False
+b,TEC,2022,0.1837008947,3,both,False
+b,TEC,2023,0.1567335314,0,report range for Scope 2 total,False
+b,TEPC,2019,0.1704971509,3,both,True
+b,TEPC,2022,0.1527483433,3,both,True
+b,TEPC,2023,0.2671317085,2,both,True
+b,TIDC,2019,0.2455834714,3,both,True
+b,TIDC,2020,0.3233165681,3,both,True
+b,TIDC,2021,0.361190733,3,both,True
+b,TIDC,2022,0.3820171152,3,both,True
+b,TIDC,2023,0.2148788444,3,both,True
+b,TVA,2019,0.1525927654,3,both,True
+b,TVA,2020,0.145030164,3,both,True
+b,TVA,2021,0.1267971628,3,both,True
+b,TVA,2022,0.1269305047,3,both,True
+b,TVA,2023,0.1263276587,2,both,True
+b,WACM,2019,0.26057935,3,both,True
+b,WACM,2020,0.1838997601,3,both,True
+b,WACM,2021,0.1788786954,3,both,True
+b,WACM,2022,0.1526044972,3,both,True
+b,WACM,2023,0.217745068,3,both,True
+b,WALC,2019,0.9558650238,3,both,True
+b,WALC,2020,0.6124088845,2,both,True
+b,WALC,2021,0.6574094899,3,both,True
+b,WALC,2022,0.7689543688,3,both,True
+b,WALC,2023,0.5353953369,3,both,True

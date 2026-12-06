@@ -1,0 +1,8 @@
+# CONFIRMATORY (xac nhan) - P2: PREREG P2/PREREG_P2_O15.md (sha256 eb8461dd...). Sets: (a) 10 S0 BAs x 2023; (b) 43 unseen BAs x 2019-2023
+item,value,detail
+A1 replicate: BAs with median closure_S3h >= 0.5 (4 h),11/41,max 0.911 (JEA); median 0.169; S3d max 0.953
+theta stable by CV<=0.5 (BAs with >=3 valid years),20/32,abs range<=0.5pp: 22/32
+M1 cells (valid conf. BA-years),both: 130; report range for load-shift claims: 11; one source suffices: 9; report range for Scope 2 total: 8,BAs with same cell in all valid years: 31/42
+S4 within core range (flat load),90/158,
+L >= 5 % (valid conf. BA-years),138/158,median L 0.209
+BD at consensus-best option < 1 (4 h),30/158,median BD 2.51; median benefit 1.19 % E

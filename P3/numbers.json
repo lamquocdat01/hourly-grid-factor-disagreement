@@ -1,0 +1,1329 @@
+{
+ "nProf": {
+  "value": 50,
+  "text": "50",
+  "label": "design"
+ },
+ "shiftPct": {
+  "value": 0.1,
+  "text": "10%",
+  "label": "design"
+ },
+ "matPct": {
+  "value": 0.1,
+  "text": "10%",
+  "label": "design"
+ },
+ "csThr": {
+  "value": 0.25,
+  "text": "25%",
+  "label": "design"
+ },
+ "blkA": {
+  "value": 2,
+  "text": "2",
+  "label": "design"
+ },
+ "blkB": {
+  "value": 4,
+  "text": "4",
+  "label": "design"
+ },
+ "blkC": {
+  "value": 6,
+  "text": "6",
+  "label": "design"
+ },
+ "nOptA": {
+  "value": 132,
+  "text": "132",
+  "label": "design"
+ },
+ "nOptB": {
+  "value": 30,
+  "text": "30",
+  "label": "design"
+ },
+ "nOptC": {
+  "value": 12,
+  "text": "12",
+  "label": "design"
+ },
+ "capPct": {
+  "value": 0.9,
+  "text": "90%",
+  "label": "design"
+ },
+ "lowMeanThr": {
+  "value": 20,
+  "text": "20",
+  "label": "design"
+ },
+ "missThr": {
+  "value": 0.05,
+  "text": "5%",
+  "label": "design"
+ },
+ "gateThr": {
+  "value": 0.1,
+  "text": "10%",
+  "label": "design"
+ },
+ "fewOptThr": {
+  "value": 5,
+  "text": "5",
+  "label": "design"
+ },
+ "minValidYrs": {
+  "value": 3,
+  "text": "3",
+  "label": "design"
+ },
+ "HoneAthrK": {
+  "value": 5,
+  "text": "5",
+  "label": "design"
+ },
+ "HoneBthr": {
+  "value": 0.4,
+  "text": "40%",
+  "label": "design"
+ },
+ "HtwoLo": {
+  "value": 0.8,
+  "text": "0.8",
+  "label": "design"
+ },
+ "HtwoHi": {
+  "value": 1.25,
+  "text": "1.25",
+  "label": "design"
+ },
+ "HtwoShareThr": {
+  "value": 0.8,
+  "text": "80%",
+  "label": "design"
+ },
+ "HtwoLmax": {
+  "value": 0.5,
+  "text": "50%",
+  "label": "design"
+ },
+ "HthreeESthr": {
+  "value": 0.8,
+  "text": "0.8",
+  "label": "design"
+ },
+ "HthreeShareThr": {
+  "value": 0.8,
+  "text": "80%",
+  "label": "design"
+ },
+ "HthreeESTthr": {
+  "value": 0.5,
+  "text": "0.5",
+  "label": "design"
+ },
+ "thermalThr": {
+  "value": 0.6,
+  "text": "60%",
+  "label": "design"
+ },
+ "Lthr": {
+  "value": 0.05,
+  "text": "5%",
+  "label": "design"
+ },
+ "nCells": {
+  "value": 288,
+  "text": "288",
+  "label": "design"
+ },
+ "nFuel": {
+  "value": 9,
+  "text": "9",
+  "label": "design"
+ },
+ "closeThr": {
+  "value": 0.5,
+  "text": "50%",
+  "label": "design"
+ },
+ "sSevenCov": {
+  "value": 0.95,
+  "text": "95%",
+  "label": "design"
+ },
+ "nUnseen": {
+  "value": 43,
+  "text": "43",
+  "label": "design"
+ },
+ "nDisc": {
+  "value": 10,
+  "text": "10",
+  "label": "design"
+ },
+ "lbKg": {
+  "value": 0.45359237,
+  "text": "0.45359237",
+  "label": "design"
+ },
+ "hiShiftPct": {
+  "value": 0.2,
+  "text": "20%",
+  "label": "design"
+ },
+ "hiMatPct": {
+  "value": 0.25,
+  "text": "25%",
+  "label": "design"
+ },
+ "discYears": {
+  "value": "2019--2022",
+  "text": "2019–2022",
+  "label": "design"
+ },
+ "confYear": {
+  "value": "2023",
+  "text": "2023",
+  "label": "design"
+ },
+ "confYears": {
+  "value": "2019--2023",
+  "text": "2019–2023",
+  "label": "design"
+ },
+ "egridYr": {
+  "value": "2023",
+  "text": "2023",
+  "label": "design"
+ },
+ "hDesOne": {
+  "value": "b916caca8370d4c9c67aea2c5a3e762af055b0ddd0c00109beed3c0a6188b6eb",
+  "text": "b916caca",
+  "label": "design"
+ },
+ "hDesOneFull": {
+  "value": "b916caca8370d4c9c67aea2c5a3e762af055b0ddd0c00109beed3c0a6188b6eb",
+  "text": "b916caca8370d4c9c67aea2c5a3e762af055b0ddd0c00109beed3c0a6188b6eb",
+  "label": "design"
+ },
+ "hDesOneTime": {
+  "value": "10:48:33",
+  "text": "10:48:33",
+  "label": "design"
+ },
+ "hDesOneB": {
+  "value": "66c5e62c09d496f4843e3776a68747101b705b7aef1b12ce8b54c12fde6235af",
+  "text": "66c5e62c",
+  "label": "design"
+ },
+ "hDesOneBFull": {
+  "value": "66c5e62c09d496f4843e3776a68747101b705b7aef1b12ce8b54c12fde6235af",
+  "text": "66c5e62c09d496f4843e3776a68747101b705b7aef1b12ce8b54c12fde6235af",
+  "label": "design"
+ },
+ "hDesOneBTime": {
+  "value": "14:45:47",
+  "text": "14:45:47",
+  "label": "design"
+ },
+ "hPrereg": {
+  "value": "eb8461ddc1d64eed5d115f291df074623eb00337e1dcf5b9b79ee3e8107d4564",
+  "text": "eb8461dd",
+  "label": "design"
+ },
+ "hPreregFull": {
+  "value": "eb8461ddc1d64eed5d115f291df074623eb00337e1dcf5b9b79ee3e8107d4564",
+  "text": "eb8461ddc1d64eed5d115f291df074623eb00337e1dcf5b9b79ee3e8107d4564",
+  "label": "design"
+ },
+ "hPreregTime": {
+  "value": "15:18:27",
+  "text": "15:18:27",
+  "label": "design"
+ },
+ "firstAccess": {
+  "value": "15:18:44",
+  "text": "15:18:44",
+  "label": "design"
+ },
+ "hashDate": {
+  "value": "2026-12-04",
+  "text": "4 December 2026",
+  "label": "design"
+ },
+ "HoneAk": {
+  "value": 8,
+  "text": "8",
+  "label": "confirmatory"
+ },
+ "HoneAn": {
+  "value": 10,
+  "text": "10",
+  "label": "confirmatory"
+ },
+ "HoneAci": {
+  "value": [
+   0.49,
+   0.943
+  ],
+  "text": "0.49–0.94",
+  "label": "confirmatory"
+ },
+ "HoneAres": {
+  "value": "ĐẠT",
+  "text": "supported",
+  "label": "confirmatory"
+ },
+ "HoneBk": {
+  "value": 29,
+  "text": "29",
+  "label": "confirmatory"
+ },
+ "HoneBn": {
+  "value": 32,
+  "text": "32",
+  "label": "confirmatory"
+ },
+ "HoneBshare": {
+  "value": 0.90625,
+  "text": "91%",
+  "label": "confirmatory"
+ },
+ "HoneBci": {
+  "value": [
+   0.758,
+   0.968
+  ],
+  "text": "0.76–0.97",
+  "label": "confirmatory"
+ },
+ "HoneBciPct": {
+  "value": [
+   0.758,
+   0.968
+  ],
+  "text": "76–97%",
+  "label": "confirmatory"
+ },
+ "Htwok": {
+  "value": 97,
+  "text": "97",
+  "label": "confirmatory"
+ },
+ "Htwon": {
+  "value": 133,
+  "text": "133",
+  "label": "confirmatory"
+ },
+ "HtwoShare": {
+  "value": 0.7293233082706767,
+  "text": "0.73",
+  "label": "confirmatory"
+ },
+ "HtwoCi": {
+  "value": [
+   0.648,
+   0.798
+  ],
+  "text": "0.65–0.80",
+  "label": "confirmatory"
+ },
+ "HtwoAk": {
+  "value": 8,
+  "text": "8",
+  "label": "confirmatory"
+ },
+ "HtwoAn": {
+  "value": 9,
+  "text": "9",
+  "label": "confirmatory"
+ },
+ "HtwoBk": {
+  "value": 89,
+  "text": "89",
+  "label": "confirmatory"
+ },
+ "HtwoBn": {
+  "value": 124,
+  "text": "124",
+  "label": "confirmatory"
+ },
+ "HtwoExk": {
+  "value": 96,
+  "text": "96",
+  "label": "confirmatory"
+ },
+ "HtwoExn": {
+  "value": 132,
+  "text": "132",
+  "label": "confirmatory"
+ },
+ "HthreeIk": {
+  "value": 42,
+  "text": "42",
+  "label": "confirmatory"
+ },
+ "HthreeIn": {
+  "value": 42,
+  "text": "42",
+  "label": "confirmatory"
+ },
+ "HthreeIIk": {
+  "value": 4,
+  "text": "4",
+  "label": "confirmatory"
+ },
+ "HthreeIIn": {
+  "value": 26,
+  "text": "26",
+  "label": "confirmatory"
+ },
+ "HthreeIIshare": {
+  "value": 0.15384615384615385,
+  "text": "0.15",
+  "label": "confirmatory"
+ },
+ "HthreeIIpass": {
+  "value": 22,
+  "text": "22",
+  "label": "confirmatory"
+ },
+ "HoneAexk": {
+  "value": 6,
+  "text": "6",
+  "label": "confirmatory"
+ },
+ "HoneAexn": {
+  "value": 8,
+  "text": "8",
+  "label": "confirmatory"
+ },
+ "HthreeIIexk": {
+  "value": 4,
+  "text": "4",
+  "label": "confirmatory"
+ },
+ "HthreeIIexn": {
+  "value": 25,
+  "text": "25",
+  "label": "confirmatory"
+ },
+ "HthreeIexk": {
+  "value": 40,
+  "text": "40",
+  "label": "confirmatory"
+ },
+ "HthreeIexn": {
+  "value": 40,
+  "text": "40",
+  "label": "confirmatory"
+ },
+ "HtwoExShare": {
+  "value": 0.7272727272727273,
+  "text": "0.73",
+  "label": "confirmatory"
+ },
+ "thrHoneA": {
+  "value": "≥ 5/10 S0 BAs pass in 2023 (BA-year pass: CS_med ≥ 25 % on ≥ 2/3 block sizes; excluded = not pass)",
+  "text": "≥ 5/10 S0 BAs pass in 2023 (BA-year pass: CS_med ≥ 25 % on ≥ 2/3 block sizes; excluded = not pass)",
+  "label": "confirmatory"
+ },
+ "thrHoneB": {
+  "value": "≥ 40 % of unseen BAs pass (BA pass: ≥ 3 passing years among valid 2019-2023; denominator: BAs with ≥ 3 valid years)",
+  "text": "≥ 40 % of unseen BAs pass (BA pass: ≥ 3 passing years among valid 2019-2023; denominator: BAs with ≥ 3 valid years)",
+  "label": "confirmatory"
+ },
+ "thrHtwo": {
+  "value": "R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in ≥ 80 % of valid BA-years with L < 50 % (decision on pooled)",
+  "text": "R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in ≥ 80 % of valid BA-years with L < 50 % (decision on pooled)",
+  "label": "confirmatory"
+ },
+ "thrHthreeI": {
+  "value": "ES (level) ≥ 0.8 in ≥ 80 % of BAs (median over valid confirmation years)",
+  "text": "ES (level) ≥ 0.8 in ≥ 80 % of BAs (median over valid confirmation years)",
+  "label": "confirmatory"
+ },
+ "thrHthreeII": {
+  "value": "ES_T < 0.5 in ≥ 80 % of thermal BAs (median eGRID thermal share ≥ 60 %)",
+  "text": "ES_T < 0.5 in ≥ 80 % of thermal BAs (median eGRID thermal share ≥ 60 %)",
+  "label": "confirmatory"
+ },
+ "csACISO": {
+  "value": 0.3324842092,
+  "text": "33%",
+  "label": "confirmatory"
+ },
+ "csAERCO": {
+  "value": 0.2800688392,
+  "text": "28%",
+  "label": "confirmatory"
+ },
+ "csAPJM": {
+  "value": 0.38891245,
+  "text": "39%",
+  "label": "confirmatory"
+ },
+ "csAMISO": {
+  "value": 0.2848346718,
+  "text": "28%",
+  "label": "confirmatory"
+ },
+ "csANYIS": {
+  "value": 0.5450120096,
+  "text": "55%",
+  "label": "confirmatory"
+ },
+ "csAISNE": {
+  "value": 0.7653144041,
+  "text": "77%",
+  "label": "confirmatory"
+ },
+ "csASWPP": {
+  "value": 0.1038933889,
+  "text": "10%",
+  "label": "confirmatory"
+ },
+ "csABPAT": {
+  "value": 1.434493053,
+  "text": "143%",
+  "label": "confirmatory"
+ },
+ "csALDWP": {
+  "value": 0.5371448033,
+  "text": "54%",
+  "label": "confirmatory"
+ },
+ "csAPACE": {
+  "value": 0.2136279858,
+  "text": "21%",
+  "label": "confirmatory"
+ },
+ "HoneAfail": {
+  "value": [
+   "PACE",
+   "SWPP"
+  ],
+  "text": "PACE and SWPP",
+  "label": "confirmatory"
+ },
+ "HoneBfail": {
+  "value": [
+   "NEVP",
+   "SCEG",
+   "SRP"
+  ],
+  "text": "NEVP, SCEG and SRP",
+  "label": "confirmatory"
+ },
+ "HoneBpool": {
+  "value": 43,
+  "text": "43",
+  "label": "confirmatory"
+ },
+ "HoneBout": {
+  "value": 11,
+  "text": "11",
+  "label": "confirmatory"
+ },
+ "HtwoMedR": {
+  "value": 1.009014679,
+  "text": "1.01",
+  "label": "confirmatory"
+ },
+ "HtwoLbig": {
+  "value": 25,
+  "text": "25",
+  "label": "confirmatory"
+ },
+ "HthreeIInames": {
+  "value": [
+   "TAL",
+   "SOCO",
+   "ERCO",
+   "FMPP"
+  ],
+  "text": "TAL, SOCO, ERCO and FMPP",
+  "label": "confirmatory"
+ },
+ "HthreeThermal": {
+  "value": 26,
+  "text": "26",
+  "label": "confirmatory"
+ },
+ "HthreeESmin": {
+  "value": 0.8440342102,
+  "text": "0.84",
+  "label": "confirmatory"
+ },
+ "HthreeESTmedTh": {
+  "value": 0.8561357754500001,
+  "text": "0.86",
+  "label": "confirmatory"
+ },
+ "estAERCO": {
+  "value": 0.2890631391,
+  "text": "0.29",
+  "label": "confirmatory"
+ },
+ "estAPJM": {
+  "value": 0.2326396894,
+  "text": "0.23",
+  "label": "confirmatory"
+ },
+ "estASWPP": {
+  "value": 0.4096952803,
+  "text": "0.41",
+  "label": "confirmatory"
+ },
+ "estAMISO": {
+  "value": 0.6020388622,
+  "text": "0.60",
+  "label": "confirmatory"
+ },
+ "HtwoOut": {
+  "value": 36,
+  "text": "36",
+  "label": "confirmatory"
+ },
+ "ciLevel": {
+  "value": 0.95,
+  "text": "95%",
+  "label": "design"
+ },
+ "ogeRecord": {
+  "value": 22052851,
+  "text": "22052851",
+  "label": "design"
+ },
+ "ogeVersion": {
+  "value": "v0.8.0",
+  "text": "v0.8.0",
+  "label": "design"
+ },
+ "ghgpDate": {
+  "value": "Q2 2027",
+  "text": "Q2 2027",
+  "label": "design"
+ },
+ "exAk": {
+  "value": 0,
+  "text": "0",
+  "label": "confirmatory"
+ },
+ "exBk": {
+  "value": 67,
+  "text": "67",
+  "label": "confirmatory"
+ },
+ "exBn": {
+  "value": 215,
+  "text": "215",
+  "label": "confirmatory"
+ },
+ "exBpct": {
+  "value": 0.3116279069767442,
+  "text": "31%",
+  "label": "confirmatory"
+ },
+ "exTzk": {
+  "value": 5,
+  "text": "5",
+  "label": "confirmatory"
+ },
+ "exTzba": {
+  "value": 1,
+  "text": "1",
+  "label": "confirmatory"
+ },
+ "exLowk": {
+  "value": 46,
+  "text": "46",
+  "label": "confirmatory"
+ },
+ "exLowba": {
+  "value": 10,
+  "text": "10",
+  "label": "confirmatory"
+ },
+ "exGatek": {
+  "value": 52,
+  "text": "52",
+  "label": "confirmatory"
+ },
+ "exGateba": {
+  "value": 18,
+  "text": "18",
+  "label": "confirmatory"
+ },
+ "exFewk": {
+  "value": 39,
+  "text": "39",
+  "label": "confirmatory"
+ },
+ "exFewba": {
+  "value": 8,
+  "text": "8",
+  "label": "confirmatory"
+ },
+ "exMissk": {
+  "value": 10,
+  "text": "10",
+  "label": "confirmatory"
+ },
+ "exMissba": {
+  "value": 6,
+  "text": "6",
+  "label": "confirmatory"
+ },
+ "exLowNames": {
+  "value": [
+   "CHPD",
+   "CPLW",
+   "DOPD",
+   "GCPD",
+   "HST",
+   "PACW",
+   "SCL",
+   "SPA",
+   "TPWR",
+   "WAUW"
+  ],
+  "text": "CHPD, CPLW, DOPD, GCPD, HST, PACW, SCL, SPA, TPWR, WAUW",
+  "label": "confirmatory"
+ },
+ "nValid": {
+  "value": 158,
+  "text": "158",
+  "label": "confirmatory"
+ },
+ "nValidA": {
+  "value": 10,
+  "text": "10",
+  "label": "confirmatory"
+ },
+ "nValidB": {
+  "value": 148,
+  "text": "148",
+  "label": "confirmatory"
+ },
+ "nBAconf": {
+  "value": 42,
+  "text": "42",
+  "label": "confirmatory"
+ },
+ "Lmedb": {
+  "value": 0.2163119562,
+  "text": "21.6%",
+  "label": "descriptive"
+ },
+ "Lmeda": {
+  "value": 0.0586295301,
+  "text": "5.9%",
+  "label": "descriptive"
+ },
+ "Lgefive": {
+  "value": 138,
+  "text": "138",
+  "label": "descriptive"
+ },
+ "Lmax": {
+  "value": 1.725975131,
+  "text": "173%",
+  "label": "descriptive"
+ },
+ "Lmaxba": {
+  "value": "PACW",
+  "text": "PACW",
+  "label": "descriptive"
+ },
+ "Lmaxyr": {
+  "value": 2020,
+  "text": "2020",
+  "label": "descriptive"
+ },
+ "Sfourin": {
+  "value": 90,
+  "text": "90",
+  "label": "descriptive"
+ },
+ "BDlow": {
+  "value": 30,
+  "text": "30",
+  "label": "descriptive"
+ },
+ "BDmed": {
+  "value": 2.506619692,
+  "text": "2.5",
+  "label": "descriptive"
+ },
+ "benMed": {
+  "value": 0.01187868842,
+  "text": "1.2%",
+  "label": "descriptive"
+ },
+ "csConfMed": {
+  "value": 0.66770699455,
+  "text": "67%",
+  "label": "descriptive"
+ },
+ "mBoth": {
+  "value": 130,
+  "text": "130",
+  "label": "descriptive"
+ },
+ "mLS": {
+  "value": 11,
+  "text": "11",
+  "label": "descriptive"
+ },
+ "mOne": {
+  "value": 9,
+  "text": "9",
+  "label": "descriptive"
+ },
+ "mScope": {
+  "value": 8,
+  "text": "8",
+  "label": "descriptive"
+ },
+ "mStable": {
+  "value": 31,
+  "text": "31",
+  "label": "descriptive"
+ },
+ "mNba": {
+  "value": 42,
+  "text": "42",
+  "label": "descriptive"
+ },
+ "mN": {
+  "value": 158,
+  "text": "158",
+  "label": "descriptive"
+ },
+ "clN": {
+  "value": 41,
+  "text": "41",
+  "label": "descriptive"
+ },
+ "clK": {
+  "value": 11,
+  "text": "11",
+  "label": "descriptive"
+ },
+ "clMed": {
+  "value": 0.1693785314,
+  "text": "17%",
+  "label": "descriptive"
+ },
+ "clDmax": {
+  "value": 0.9534134446,
+  "text": "0.95",
+  "label": "descriptive"
+ },
+ "clJEA": {
+  "value": 0.9108966275,
+  "text": "0.91",
+  "label": "descriptive"
+ },
+ "clTAL": {
+  "value": 0.8900083505,
+  "text": "0.89",
+  "label": "descriptive"
+ },
+ "clSOCO": {
+  "value": 0.8325349324,
+  "text": "0.83",
+  "label": "descriptive"
+ },
+ "clEPE": {
+  "value": 0.7986478365,
+  "text": "0.80",
+  "label": "descriptive"
+ },
+ "clTIDC": {
+  "value": 0.7512668582,
+  "text": "0.75",
+  "label": "descriptive"
+ },
+ "clAVA": {
+  "value": -1.47331695,
+  "text": "−1.47",
+  "label": "descriptive"
+ },
+ "clLDWPa": {
+  "value": 0.6918273437,
+  "text": "0.69",
+  "label": "descriptive"
+ },
+ "clHiNames": {
+  "value": [
+   "JEA",
+   "TAL",
+   "SOCO",
+   "EPE",
+   "TIDC",
+   "IPCO",
+   "LDWP",
+   "SEC",
+   "PSEI",
+   "FPC",
+   "SRP"
+  ],
+  "text": "JEA, TAL, SOCO, EPE, TIDC, IPCO, LDWP, SEC, PSEI, FPC, SRP",
+  "label": "descriptive"
+ },
+ "clHiThermal": {
+  "value": 9,
+  "text": "9",
+  "label": "descriptive"
+ },
+ "thN": {
+  "value": 32,
+  "text": "32",
+  "label": "descriptive"
+ },
+ "thCV": {
+  "value": 20,
+  "text": "20",
+  "label": "descriptive"
+ },
+ "thAbs": {
+  "value": 22,
+  "text": "22",
+  "label": "descriptive"
+ },
+ "sevN": {
+  "value": 153,
+  "text": "153",
+  "label": "descriptive"
+ },
+ "sevNear": {
+  "value": 150,
+  "text": "150",
+  "label": "descriptive"
+ },
+ "sevSkip": {
+  "value": 5,
+  "text": "5",
+  "label": "descriptive"
+ },
+ "sevLvMed": {
+  "value": -0.04118519217,
+  "text": "−4.1%",
+  "label": "descriptive"
+ },
+ "sevLvIQR": {
+  "value": [
+   -0.1511080919,
+   0.03403995315
+  ],
+  "text": "−15.1% to +3.4%",
+  "label": "descriptive"
+ },
+ "sevCorr": {
+  "value": 0.8965625004,
+  "text": "0.90",
+  "label": "descriptive"
+ },
+ "sevIn": {
+  "value": 0.6535947712418301,
+  "text": "65%",
+  "label": "descriptive"
+ },
+ "sevCSa": {
+  "value": 0.6428110272,
+  "text": "0.64",
+  "label": "descriptive"
+ },
+ "sevCSb": {
+  "value": 0.6925530769,
+  "text": "0.69",
+  "label": "descriptive"
+ },
+ "gTwoK": {
+  "value": 7,
+  "text": "7",
+  "label": "exploratory"
+ },
+ "gTwoNames": {
+  "value": [
+   "CISO",
+   "MISO",
+   "NYIS",
+   "ISNE",
+   "BPAT",
+   "LDWP",
+   "PACE"
+  ],
+  "text": "CISO, MISO, NYIS, ISNE, BPAT, LDWP, PACE",
+  "label": "exploratory"
+ },
+ "LdMISO": {
+  "value": 0.029009318015,
+  "text": "2.9%",
+  "label": "exploratory"
+ },
+ "LdNYIS": {
+  "value": 0.0336983204,
+  "text": "3.4%",
+  "label": "exploratory"
+ },
+ "LdBPAT": {
+  "value": 1.0479673864999999,
+  "text": "105%",
+  "label": "exploratory"
+ },
+ "LdLDWP": {
+  "value": 0.3092291284,
+  "text": "30.9%",
+  "label": "exploratory"
+ },
+ "LdERCO": {
+  "value": 0.01376941039,
+  "text": "1.4%",
+  "label": "exploratory"
+ },
+ "LdPJM": {
+  "value": 0.01931807795,
+  "text": "1.9%",
+  "label": "exploratory"
+ },
+ "csDMISO": {
+  "value": 0.38074480285,
+  "text": "38%",
+  "label": "exploratory"
+ },
+ "csDNYIS": {
+  "value": 0.40455858525,
+  "text": "40%",
+  "label": "exploratory"
+ },
+ "csDERCO": {
+  "value": 0.1828280984,
+  "text": "18%",
+  "label": "exploratory"
+ },
+ "csDPJM": {
+  "value": 0.2643776165,
+  "text": "26%",
+  "label": "exploratory"
+ },
+ "csDSWPP": {
+  "value": 0.092401800295,
+  "text": "9%",
+  "label": "exploratory"
+ },
+ "csDPACE": {
+  "value": 0.44756484360000004,
+  "text": "45%",
+  "label": "exploratory"
+ },
+ "gThreeMin": {
+  "value": 0.8630311453,
+  "text": "0.86",
+  "label": "exploratory"
+ },
+ "estDERCO": {
+  "value": 0.27430485969999996,
+  "text": "0.27",
+  "label": "exploratory"
+ },
+ "estDPJM": {
+  "value": 0.38754283754999996,
+  "text": "0.39",
+  "label": "exploratory"
+ },
+ "estDMISO": {
+  "value": 0.44173056615,
+  "text": "0.44",
+  "label": "exploratory"
+ },
+ "estDSWPP": {
+  "value": 0.2200225207,
+  "text": "0.22",
+  "label": "exploratory"
+ },
+ "ecBPAT": {
+  "value": 0.79188449485,
+  "text": "79%",
+  "label": "exploratory"
+ },
+ "eaBPAT": {
+  "value": 0.260131547,
+  "text": "26%",
+  "label": "exploratory"
+ },
+ "eaLDWP": {
+  "value": -0.3092291284,
+  "text": "−31%",
+  "label": "exploratory"
+ },
+ "centLo": {
+  "value": 0.57,
+  "text": "57%",
+  "label": "exploratory"
+ },
+ "centHi": {
+  "value": 0.75,
+  "text": "75%",
+  "label": "exploratory"
+ },
+ "gTwoFlat": {
+  "value": 7,
+  "text": "7",
+  "label": "exploratory"
+ },
+ "gTwoShift": {
+  "value": 7,
+  "text": "7",
+  "label": "exploratory"
+ },
+ "gTwoThr": {
+  "value": 6,
+  "text": "6",
+  "label": "exploratory"
+ },
+ "aOneK": {
+  "value": 0,
+  "text": "0",
+  "label": "exploratory"
+ },
+ "aOneN": {
+  "value": 9,
+  "text": "9",
+  "label": "exploratory"
+ },
+ "aOneMax": {
+  "value": 0.39278006894999995,
+  "text": "39%",
+  "label": "exploratory"
+ },
+ "aOneMaxBA": {
+  "value": "LDWP",
+  "text": "LDWP",
+  "label": "exploratory"
+ },
+ "aTwoK": {
+  "value": 6,
+  "text": "6",
+  "label": "exploratory"
+ },
+ "aTwoN": {
+  "value": 10,
+  "text": "10",
+  "label": "exploratory"
+ },
+ "adPctDisc": {
+  "value": 0.0037802352375,
+  "text": "0.4%",
+  "label": "descriptive"
+ },
+ "adPctIQRDisc": {
+  "value": [
+   0.0012386460535,
+   0.0062041376495
+  ],
+  "text": "0.1%–0.6%",
+  "label": "descriptive"
+ },
+ "adKgDisc": {
+  "value": 8.63426199,
+  "text": "9",
+  "label": "descriptive"
+ },
+ "adKgIQRDisc": {
+  "value": [
+   5.13270471175,
+   16.14702102
+  ],
+  "text": "5–16",
+  "label": "descriptive"
+ },
+ "adNDisc": {
+  "value": 40,
+  "text": "40",
+  "label": "descriptive"
+ },
+ "adPctA": {
+  "value": 0.0025467421315,
+  "text": "0.3%",
+  "label": "descriptive"
+ },
+ "adPctIQRA": {
+  "value": [
+   0.0016946532077499999,
+   0.009934285274249999
+  ],
+  "text": "0.2%–1.0%",
+  "label": "descriptive"
+ },
+ "adKgA": {
+  "value": 8.0384563565,
+  "text": "8",
+  "label": "descriptive"
+ },
+ "adKgIQRA": {
+  "value": [
+   5.701228583000001,
+   17.526076314999997
+  ],
+  "text": "6–18",
+  "label": "descriptive"
+ },
+ "adNA": {
+  "value": 10,
+  "text": "10",
+  "label": "descriptive"
+ },
+ "adPctB": {
+  "value": 0.0035391644730000003,
+  "text": "0.4%",
+  "label": "descriptive"
+ },
+ "adPctIQRB": {
+  "value": [
+   0.00189492269975,
+   0.007181580567000001
+  ],
+  "text": "0.2%–0.7%",
+  "label": "descriptive"
+ },
+ "adKgB": {
+  "value": 12.659107259999999,
+  "text": "13",
+  "label": "descriptive"
+ },
+ "adKgIQRB": {
+  "value": [
+   8.73428861475,
+   20.86302166
+  ],
+  "text": "9–21",
+  "label": "descriptive"
+ },
+ "adNB": {
+  "value": 148,
+  "text": "148",
+  "label": "descriptive"
+ },
+ "adPctAll": {
+  "value": 0.0035391644730000003,
+  "text": "0.4%",
+  "label": "descriptive"
+ },
+ "adPctIQRAll": {
+  "value": [
+   0.0017427949082500001,
+   0.007186952997
+  ],
+  "text": "0.2%–0.7%",
+  "label": "descriptive"
+ },
+ "adKgAll": {
+  "value": 11.234993405,
+  "text": "11",
+  "label": "descriptive"
+ },
+ "adKgIQRAll": {
+  "value": [
+   7.2799525385,
+   19.053788205
+  ],
+  "text": "7–19",
+  "label": "descriptive"
+ },
+ "adNAll": {
+  "value": 198,
+  "text": "198",
+  "label": "descriptive"
+ },
+ "adCSPGE": {
+  "value": 3.577110672,
+  "text": "358%",
+  "label": "descriptive"
+ },
+ "adPctPGE": {
+  "value": 0.005787844618,
+  "text": "0.6%",
+  "label": "descriptive"
+ },
+ "adKgPGE": {
+  "value": 17.23479309,
+  "text": "17",
+  "label": "descriptive"
+ },
+ "adBenPGE": {
+  "value": 0.004470976849,
+  "text": "0.4%",
+  "label": "descriptive"
+ },
+ "adPctRankPGE": {
+  "value": 0.6919191919191919,
+  "text": "69%",
+  "label": "descriptive"
+ },
+ "adCSPSEI": {
+  "value": 3.476872754,
+  "text": "348%",
+  "label": "descriptive"
+ },
+ "adPctPSEI": {
+  "value": 0.0065199243684999995,
+  "text": "0.7%",
+  "label": "descriptive"
+ },
+ "adKgPSEI": {
+  "value": 16.26864499,
+  "text": "16",
+  "label": "descriptive"
+ },
+ "adBenPSEI": {
+  "value": 0.005627435669500001,
+  "text": "0.6%",
+  "label": "descriptive"
+ },
+ "adPctRankPSEI": {
+  "value": 0.7272727272727273,
+  "text": "73%",
+  "label": "descriptive"
+ },
+ "adCSSEC": {
+  "value": 3.337541146,
+  "text": "334%",
+  "label": "descriptive"
+ },
+ "adPctSEC": {
+  "value": 0.001298102437,
+  "text": "0.1%",
+  "label": "descriptive"
+ },
+ "adKgSEC": {
+  "value": 8.683963317,
+  "text": "9",
+  "label": "descriptive"
+ },
+ "adBenSEC": {
+  "value": 0.0009757582568,
+  "text": "0.1%",
+  "label": "descriptive"
+ },
+ "adPctRankSEC": {
+  "value": 0.12626262626262627,
+  "text": "13%",
+  "label": "descriptive"
+ },
+ "adCheck": {
+  "value": 0.0,
+  "text": "0e+00",
+  "label": "descriptive"
+ },
+ "adCheckPass": {
+  "value": true,
+  "text": "True",
+  "label": "descriptive"
+ }
+}

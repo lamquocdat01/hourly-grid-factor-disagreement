@@ -1,0 +1,261 @@
+macro,value,text,source_file,column_or_key,filter,evidence_label
+\nProf,50,50,P2/PREREG_P2_O15.md,§1 Tải,,design
+\shiftPct,0.1,10%,P2/PREREG_P2_O15.md,§3,,design
+\matPct,0.1,10%,P2/PREREG_P2_O15.md,§3,,design
+\csThr,0.25,25%,P2/PREREG_P2_O15.md,§3,,design
+\blkA,2,2,P2/PREREG_P2_O15.md,§3,,design
+\blkB,4,4,P2/PREREG_P2_O15.md,§3,,design
+\blkC,6,6,P2/PREREG_P2_O15.md,§3,,design
+\nOptA,132,132,P1/DESIGN_P1_O15.md,§5,,design
+\nOptB,30,30,P1/DESIGN_P1_O15.md,§5,,design
+\nOptC,12,12,P1/DESIGN_P1_O15.md,§5,,design
+\capPct,0.9,90%,P1/DESIGN_P1_O15.md,§5,,design
+\lowMeanThr,20,20,P2/PREREG_P2_O15.md,§2 low_mean,,design
+\missThr,0.05,5%,P2/PREREG_P2_O15.md,§2 missing_hours,,design
+\gateThr,0.1,10%,P2/PREREG_P2_O15.md,§2 gate_fail,,design
+\fewOptThr,5,5,P2/PREREG_P2_O15.md,§2 few_options,,design
+\minValidYrs,3,3,P2/PREREG_P2_O15.md,§2,,design
+\HoneAthrK,5,5,P2/PREREG_P2_O15.md,§3 H1(a),,design
+\HoneBthr,0.4,40%,P2/PREREG_P2_O15.md,§3 H1(b),,design
+\HtwoLo,0.8,0.8,P2/PREREG_P2_O15.md,§3 H2,,design
+\HtwoHi,1.25,1.25,P2/PREREG_P2_O15.md,§3 H2,,design
+\HtwoShareThr,0.8,80%,P2/PREREG_P2_O15.md,§3 H2,,design
+\HtwoLmax,0.5,50%,P2/PREREG_P2_O15.md,§3 H2,,design
+\HthreeESthr,0.8,0.8,P2/PREREG_P2_O15.md,§3 H3,,design
+\HthreeShareThr,0.8,80%,P2/PREREG_P2_O15.md,§3 H3,,design
+\HthreeESTthr,0.5,0.5,P2/PREREG_P2_O15.md,§3 H3,,design
+\thermalThr,0.6,60%,P2/PREREG_P2_O15.md,§3 H3,,design
+\Lthr,0.05,5%,P1/DESIGN_P1_O15.md,§6 M1,,design
+\nCells,288,288,P1/DESIGN_P1_O15.md,§3,,design
+\nFuel,9,9,P1b/DESIGN_P1b_O15.md,§1,,design
+\closeThr,0.5,50%,P1b/DESIGN_P1b_O15.md,§3 A1,,design
+\sSevenCov,0.95,95%,P2/P2_REPORT_O15.md,§4 lệch 3,,design
+\nUnseen,43,43,P2/PREREG_P2_O15.md,§0 (b),,design
+\nDisc,10,10,P2/PREREG_P2_O15.md,§0 (a),,design
+\lbKg,0.45359237,0.45359237,s0/PREREG,đổi đơn vị,,design
+\hiShiftPct,0.2,20%,P1/DESIGN_P1_O15.md,§5 độ nhạy,,design
+\hiMatPct,0.25,25%,P1/DESIGN_P1_O15.md,§5 độ nhạy,,design
+\discYears,"""2019--2022""",2019--2022,P2/PREREG_P2_O15.md,§0,,design
+\confYear,"""2023""",2023,P2/PREREG_P2_O15.md,§0,,design
+\confYears,"""2019--2023""",2019--2023,P2/PREREG_P2_O15.md,§0,,design
+\egridYr,"""2023""",2023,P2/PREREG_P2_O15.md,§0,,design
+\hDesOne,"""b916caca8370d4c9c67aea2c5a3e762af055b0ddd0c00109beed3c0a6188b6eb""",b916caca,P1\DESIGN_P1_O15.sha256,sha256,dòng 1,design
+\hDesOneFull,"""b916caca8370d4c9c67aea2c5a3e762af055b0ddd0c00109beed3c0a6188b6eb""",b916caca8370d4c9c67aea2c5a3e762af055b0ddd0c00109beed3c0a6188b6eb,P1\DESIGN_P1_O15.sha256,sha256,dòng 1,design
+\hDesOneTime,"""10:48:33""",10:48:33,P1\DESIGN_P1_O15.sha256,hashed,dòng 2,design
+\hDesOneB,"""66c5e62c09d496f4843e3776a68747101b705b7aef1b12ce8b54c12fde6235af""",66c5e62c,P1b\DESIGN_P1b_O15.sha256,sha256,dòng 1,design
+\hDesOneBFull,"""66c5e62c09d496f4843e3776a68747101b705b7aef1b12ce8b54c12fde6235af""",66c5e62c09d496f4843e3776a68747101b705b7aef1b12ce8b54c12fde6235af,P1b\DESIGN_P1b_O15.sha256,sha256,dòng 1,design
+\hDesOneBTime,"""14:45:47""",14:45:47,P1b\DESIGN_P1b_O15.sha256,hashed,dòng 2,design
+\hPrereg,"""eb8461ddc1d64eed5d115f291df074623eb00337e1dcf5b9b79ee3e8107d4564""",eb8461dd,P2\PREREG_P2_O15.sha256,sha256,dòng 1,design
+\hPreregFull,"""eb8461ddc1d64eed5d115f291df074623eb00337e1dcf5b9b79ee3e8107d4564""",eb8461ddc1d64eed5d115f291df074623eb00337e1dcf5b9b79ee3e8107d4564,P2\PREREG_P2_O15.sha256,sha256,dòng 1,design
+\hPreregTime,"""15:18:27""",15:18:27,P2\PREREG_P2_O15.sha256,hashed,dòng 2,design
+\firstAccess,"""15:18:44""",15:18:44,P2/access_log.csv,datetime_ict,dòng đầu,design
+\hashDate,"""2026-12-04""",4 December 2026,P2/PREREG_P2_O15.sha256,hashed,,design
+\HoneAk,8,8,P2/hypotheses_summary.csv,value,H1(a) all10,confirmatory
+\HoneAn,10,10,P2/hypotheses_summary.csv,value,H1(a) all10,confirmatory
+\HoneAci,"[0.49, 0.943]",0.49--0.94,P2/hypotheses_summary.csv,ci95_wilson,H1(a) all10,confirmatory
+\HoneAres,"""\u0110\u1ea0T""",supported,P2/hypotheses_summary.csv,result,H1(a),confirmatory
+\HoneBk,29,29,P2/hypotheses_summary.csv,value,H1(b),confirmatory
+\HoneBn,32,32,P2/hypotheses_summary.csv,value,H1(b),confirmatory
+\HoneBshare,0.90625,91%,P2/hypotheses_summary.csv,value,H1(b),confirmatory
+\HoneBci,"[0.758, 0.968]",0.76--0.97,P2/hypotheses_summary.csv,ci95_wilson,H1(b),confirmatory
+\HoneBciPct,"[0.758, 0.968]",76--97%,P2/hypotheses_summary.csv,ci95_wilson,H1(b),confirmatory
+\Htwok,97,97,P2/hypotheses_summary.csv,value,H2 pooled (a)+(b),confirmatory
+\Htwon,133,133,P2/hypotheses_summary.csv,value,H2 pooled (a)+(b),confirmatory
+\HtwoShare,0.7293233082706767,0.73,P2/hypotheses_summary.csv,value,H2 pooled,confirmatory
+\HtwoCi,"[0.648, 0.798]",0.65--0.80,P2/hypotheses_summary.csv,ci95_wilson,H2 pooled,confirmatory
+\HtwoAk,8,8,P2/hypotheses_summary.csv,value,H2 (a),confirmatory
+\HtwoAn,9,9,P2/hypotheses_summary.csv,value,H2 (a),confirmatory
+\HtwoBk,89,89,P2/hypotheses_summary.csv,value,H2 (b),confirmatory
+\HtwoBn,124,124,P2/hypotheses_summary.csv,value,H2 (b),confirmatory
+\HtwoExk,96,96,P2/hypotheses_summary.csv,value,H2 pooled excl_BPAT_LDWP,confirmatory
+\HtwoExn,132,132,P2/hypotheses_summary.csv,value,H2 pooled excl_BPAT_LDWP,confirmatory
+\HthreeIk,42,42,P2/hypotheses_summary.csv,value,H3(i),confirmatory
+\HthreeIn,42,42,P2/hypotheses_summary.csv,value,H3(i),confirmatory
+\HthreeIIk,4,4,P2/hypotheses_summary.csv,value,H3(ii),confirmatory
+\HthreeIIn,26,26,P2/hypotheses_summary.csv,value,H3(ii),confirmatory
+\HthreeIIshare,0.15384615384615385,0.15,P2/hypotheses_summary.csv,value,H3(ii),confirmatory
+\HthreeIIpass,22,22,P2/hypotheses_summary.csv,value,H3(ii): n - k (ES_T >= 0.5),confirmatory
+\HoneAexk,6,6,P2/hypotheses_summary.csv,value,H1(a) excl,confirmatory
+\HoneAexn,8,8,P2/hypotheses_summary.csv,value,H1(a) excl,confirmatory
+\HthreeIIexk,4,4,P2/hypotheses_summary.csv,value,H3(ii) excl,confirmatory
+\HthreeIIexn,25,25,P2/hypotheses_summary.csv,value,H3(ii) excl,confirmatory
+\HthreeIexk,40,40,P2/hypotheses_summary.csv,value,H3(i) excl,confirmatory
+\HthreeIexn,40,40,P2/hypotheses_summary.csv,value,H3(i) excl,confirmatory
+\HtwoExShare,0.7272727272727273,0.73,P2/hypotheses_summary.csv,value,H2 pooled excl,confirmatory
+\thrHoneA,"""\u2265 5/10 S0 BAs pass in 2023 (BA-year pass: CS_med \u2265 25 % on \u2265 2/3 block sizes; excluded = not pass)""",≥ 5/10 S0 BAs pass in 2023 (BA-year pass: CS_med ≥ 25 % on ≥ 2/3 block sizes; excluded = not pass),P2/hypotheses_summary.csv,threshold_verbatim,H1(a) all10,confirmatory
+\thrHoneB,"""\u2265 40 % of unseen BAs pass (BA pass: \u2265 3 passing years among valid 2019-2023; denominator: BAs with \u2265 3 valid years)""",≥ 40 % of unseen BAs pass (BA pass: ≥ 3 passing years among valid 2019-2023; denominator: BAs with ≥ 3 valid years),P2/hypotheses_summary.csv,threshold_verbatim,H1(b) unseen,confirmatory
+\thrHtwo,"""R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in \u2265 80 % of valid BA-years with L < 50 % (decision on pooled)""","R = CS_norm/CS_raw (4 h) in [0.8, 1.25] in ≥ 80 % of valid BA-years with L < 50 % (decision on pooled)",P2/hypotheses_summary.csv,threshold_verbatim,H2 pooled (a)+(b),confirmatory
+\thrHthreeI,"""ES (level) \u2265 0.8 in \u2265 80 % of BAs (median over valid confirmation years)""",ES (level) ≥ 0.8 in ≥ 80 % of BAs (median over valid confirmation years),P2/hypotheses_summary.csv,threshold_verbatim,H3(i) pooled (a)+(b),confirmatory
+\thrHthreeII,"""ES_T < 0.5 in \u2265 80 % of thermal BAs (median eGRID thermal share \u2265 60 %)""",ES_T < 0.5 in ≥ 80 % of thermal BAs (median eGRID thermal share ≥ 60 %),P2/hypotheses_summary.csv,threshold_verbatim,H3(ii) pooled (a)+(b),confirmatory
+\csACISO,0.3324842092,33%,P2/h1_a.csv,CS_med_4h,"ba=CISO, 2023",confirmatory
+\csAERCO,0.2800688392,28%,P2/h1_a.csv,CS_med_4h,"ba=ERCO, 2023",confirmatory
+\csAPJM,0.38891245,39%,P2/h1_a.csv,CS_med_4h,"ba=PJM, 2023",confirmatory
+\csAMISO,0.2848346718,28%,P2/h1_a.csv,CS_med_4h,"ba=MISO, 2023",confirmatory
+\csANYIS,0.5450120096,55%,P2/h1_a.csv,CS_med_4h,"ba=NYIS, 2023",confirmatory
+\csAISNE,0.7653144041,77%,P2/h1_a.csv,CS_med_4h,"ba=ISNE, 2023",confirmatory
+\csASWPP,0.1038933889,10%,P2/h1_a.csv,CS_med_4h,"ba=SWPP, 2023",confirmatory
+\csABPAT,1.434493053,143%,P2/h1_a.csv,CS_med_4h,"ba=BPAT, 2023",confirmatory
+\csALDWP,0.5371448033,54%,P2/h1_a.csv,CS_med_4h,"ba=LDWP, 2023",confirmatory
+\csAPACE,0.2136279858,21%,P2/h1_a.csv,CS_med_4h,"ba=PACE, 2023",confirmatory
+\HoneAfail,"[""PACE"", ""SWPP""]",PACE and SWPP,P2/h1_a.csv,pass_year,False,confirmatory
+\HoneBfail,"[""NEVP"", ""SCEG"", ""SRP""]","NEVP, SCEG and SRP",P2/h1_b.csv,ba_pass,in_denominator & not pass,confirmatory
+\HoneBpool,43,43,P2/h1_b.csv,rows,,confirmatory
+\HoneBout,11,11,P2/h1_b.csv,in_denominator,False,confirmatory
+\HtwoMedR,1.009014679,1.01,P2/h2.csv,R,L_ge_50 == False,confirmatory
+\HtwoLbig,25,25,P2/h2.csv,L_ge_50,True,confirmatory
+\HthreeIInames,"[""TAL"", ""SOCO"", ""ERCO"", ""FMPP""]","TAL, SOCO, ERCO and FMPP",P2/h3.csv,ES_T,thermal & ES_T < 0.5,confirmatory
+\HthreeThermal,26,26,P2/h3.csv,thermal,True,confirmatory
+\HthreeESmin,0.8440342102,0.84,P2/h3.csv,ES,min over 42 BAs,confirmatory
+\HthreeESTmedTh,0.8561357754500001,0.86,P2/h3.csv,ES_T,"thermal, median",confirmatory
+\estAERCO,0.2890631391,0.29,P2/h3.csv,ES_T,"set=a, ba=ERCO (2023)",confirmatory
+\estAPJM,0.2326396894,0.23,P2/h3.csv,ES_T,"set=a, ba=PJM (2023)",confirmatory
+\estASWPP,0.4096952803,0.41,P2/h3.csv,ES_T,"set=a, ba=SWPP (2023)",confirmatory
+\estAMISO,0.6020388622,0.60,P2/h3.csv,ES_T,"set=a, ba=MISO (2023)",confirmatory
+\HtwoOut,36,36,P2/hypotheses_summary.csv,value,H2 pooled: n - k (R outside band),confirmatory
+\ciLevel,0.95,95%,P2/PREREG_P2_O15.md,§3 Wilson,,design
+\ogeRecord,22052851,22052851,P2/PREREG_P2_O15.md,§0 OGE,,design
+\ogeVersion,"""v0.8.0""",v0.8.0,P2/PREREG_P2_O15.md,§0 OGE,,design
+\ghgpDate,"""Q2 2027""",Q2 2027,lit/READ_GHGP2026_Scope2-Workshop.md,tr. 2,consultation planned,design
+\exAk,0,0,P2/exclusions.csv,excluded,set=a,confirmatory
+\exBk,67,67,P2/exclusions.csv,excluded,set=b,confirmatory
+\exBn,215,215,P2/exclusions.csv,rows,set=b,confirmatory
+\exBpct,0.3116279069767442,31%,P2/exclusions.csv,excluded,set=b mean,confirmatory
+\exTzk,5,5,P2/exclusions.csv,tz_unknown,True (BA-years),confirmatory
+\exTzba,1,1,P2/exclusions.csv,tz_unknown,True (distinct BAs),confirmatory
+\exLowk,46,46,P2/exclusions.csv,low_mean,True (BA-years),confirmatory
+\exLowba,10,10,P2/exclusions.csv,low_mean,True (distinct BAs),confirmatory
+\exGatek,52,52,P2/exclusions.csv,gate_fail,True (BA-years),confirmatory
+\exGateba,18,18,P2/exclusions.csv,gate_fail,True (distinct BAs),confirmatory
+\exFewk,39,39,P2/exclusions.csv,few_options,True (BA-years),confirmatory
+\exFewba,8,8,P2/exclusions.csv,few_options,True (distinct BAs),confirmatory
+\exMissk,10,10,P2/exclusions.csv,missing_hours,True (BA-years),confirmatory
+\exMissba,6,6,P2/exclusions.csv,missing_hours,True (distinct BAs),confirmatory
+\exLowNames,"[""CHPD"", ""CPLW"", ""DOPD"", ""GCPD"", ""HST"", ""PACW"", ""SCL"", ""SPA"", ""TPWR"", ""WAUW""]","CHPD, CPLW, DOPD, GCPD, HST, PACW, SCL, SPA, TPWR, WAUW",P2/exclusions.csv,low_mean,True,confirmatory
+\nValid,158,158,P2/exclusions.csv,excluded,False,confirmatory
+\nValidA,10,10,P2/exclusions.csv,excluded,False & set=a,confirmatory
+\nValidB,148,148,P2/exclusions.csv,excluded,False & set=b,confirmatory
+\nBAconf,42,42,P2/exclusions.csv,ba,"valid, distinct",confirmatory
+\Lmedb,0.2163119562,21.6%,P2/secondary_level_scope2.csv,L,set=b median,descriptive
+\Lmeda,0.0586295301,5.9%,P2/secondary_level_scope2.csv,L,set=a median,descriptive
+\Lgefive,138,138,P2/secondary_level_scope2.csv,L,>= 0.05,descriptive
+\Lmax,1.725975131,173%,P2/secondary_level_scope2.csv,L,max,descriptive
+\Lmaxba,"""PACW""",PACW,P2/secondary_level_scope2.csv,ba,argmax L,descriptive
+\Lmaxyr,2020,2020,P2/secondary_level_scope2.csv,year,argmax L,descriptive
+\Sfourin,90,90,P2/secondary_level_scope2.csv,S4_within_core_range,True,descriptive
+\BDlow,30,30,P2/secondary_timing.csv,BD_best_med,< 1,descriptive
+\BDmed,2.506619692,2.5,P2/secondary_timing.csv,BD_best_med,median,descriptive
+\benMed,0.01187868842,1.2%,P2/secondary_timing.csv,benefit_best_pct_E,median,descriptive
+\csConfMed,0.66770699455,67%,P2/secondary_timing.csv,CS_med (4 h),"median, 158 BA-years",descriptive
+\mBoth,130,130,P2/secondary_m1.csv,cell,== both,descriptive
+\mLS,11,11,P2/secondary_m1.csv,cell,== report range for load-shift claims,descriptive
+\mOne,9,9,P2/secondary_m1.csv,cell,== one source suffices,descriptive
+\mScope,8,8,P2/secondary_m1.csv,cell,== report range for Scope 2 total,descriptive
+\mStable,31,31,P2/secondary_m1.csv,cell_stable,per BA,descriptive
+\mNba,42,42,P2/secondary_m1.csv,ba,distinct,descriptive
+\mN,158,158,P2/secondary_m1.csv,rows,,descriptive
+\clN,41,41,P2/secondary_a1_closure.csv,closure_S3h_med,not NaN,descriptive
+\clK,11,11,P2/secondary_a1_closure.csv,closure_S3h_med,>= 0.5,descriptive
+\clMed,0.1693785314,17%,P2/secondary_a1_closure.csv,closure_S3h_med,median,descriptive
+\clDmax,0.9534134446,0.95,P2/secondary_a1_closure.csv,closure_S3d_med,max,descriptive
+\clJEA,0.9108966275,0.91,P2/secondary_a1_closure.csv,closure_S3h_med,ba=JEA,descriptive
+\clTAL,0.8900083505,0.89,P2/secondary_a1_closure.csv,closure_S3h_med,ba=TAL,descriptive
+\clSOCO,0.8325349324,0.83,P2/secondary_a1_closure.csv,closure_S3h_med,ba=SOCO,descriptive
+\clEPE,0.7986478365,0.80,P2/secondary_a1_closure.csv,closure_S3h_med,ba=EPE,descriptive
+\clTIDC,0.7512668582,0.75,P2/secondary_a1_closure.csv,closure_S3h_med,ba=TIDC,descriptive
+\clAVA,-1.47331695,−1.47,P2/secondary_a1_closure.csv,closure_S3h_med,ba=AVA,descriptive
+\clLDWPa,0.6918273437,0.69,P2/secondary_a1_closure.csv,closure_S3h_med,ba=LDWP set=a,descriptive
+\clHiNames,"[""JEA"", ""TAL"", ""SOCO"", ""EPE"", ""TIDC"", ""IPCO"", ""LDWP"", ""SEC"", ""PSEI"", ""FPC"", ""SRP""]","JEA, TAL, SOCO, EPE, TIDC, IPCO, LDWP, SEC, PSEI, FPC, SRP",P2/secondary_a1_closure.csv,closure_S3h_med,>= 0.5,descriptive
+\clHiThermal,9,9,P2/secondary_a1_closure.csv + P2/h3.csv,thermal,closure >= 0.5 & thermal,descriptive
+\thN,32,32,P2/secondary_theta.csv,size,>= 3,descriptive
+\thCV,20,20,P2/secondary_theta.csv,stable_cv,True,descriptive
+\thAbs,22,22,P2/secondary_theta.csv,stable_abs_0p5pp,True,descriptive
+\sevN,153,153,P2/secondary_s7.csv,status,ok & set != discovery,descriptive
+\sevNear,150,150,P2/secondary_s7.csv,S7g_nearest_core_profile,== S3r,descriptive
+\sevSkip,5,5,P2/secondary_s7.csv,status,!= ok (confirmation),descriptive
+\sevLvMed,-0.04118519217,−4.1%,P2/secondary_s7.csv,S7g_vs_S2co2,median,descriptive
+\sevLvIQR,"[-0.1511080919, 0.03403995315]",−15.1% to +3.4%,P2/secondary_s7.csv,S7g_vs_S2co2,"q25, q75",descriptive
+\sevCorr,0.8965625004,0.90,P2/secondary_s7.csv,corr_S7g_S2co2,median,descriptive
+\sevIn,0.6535947712418301,65%,P2/secondary_s7.csv,S7g_in_core_range_mu,mean,descriptive
+\sevCSa,0.6428110272,0.64,P2/secondary_s7.csv,CS_med_4h_core,median,descriptive
+\sevCSb,0.6925530769,0.69,P2/secondary_s7.csv,CS_med_4h_core_plus_S7g,median,descriptive
+\gTwoK,7,7,P1/gates_p1.csv,value,G2 main,exploratory
+\gTwoNames,"[""CISO"", ""MISO"", ""NYIS"", ""ISNE"", ""BPAT"", ""LDWP"", ""PACE""]","CISO, MISO, NYIS, ISNE, BPAT, LDWP, PACE",P1/gates_p1.csv,value,G2 main,exploratory
+\LdMISO,0.029009318015,2.9%,P1/e1_level_timing.csv,L,"ba=MISO, median 2019-2022",exploratory
+\LdNYIS,0.0336983204,3.4%,P1/e1_level_timing.csv,L,"ba=NYIS, median 2019-2022",exploratory
+\LdBPAT,1.0479673864999999,105%,P1/e1_level_timing.csv,L,"ba=BPAT, median 2019-2022",exploratory
+\LdLDWP,0.3092291284,30.9%,P1/e1_level_timing.csv,L,"ba=LDWP, median 2019-2022",exploratory
+\LdERCO,0.01376941039,1.4%,P1/e1_level_timing.csv,L,"ba=ERCO, median 2019-2022",exploratory
+\LdPJM,0.01931807795,1.9%,P1/e1_level_timing.csv,L,"ba=PJM, median 2019-2022",exploratory
+\csDMISO,0.38074480285,38%,P1/e3_claim_spread.csv,CS_med,"ba=MISO, bdg2, 4 h, 10%/10%, median 2019-2022",exploratory
+\csDNYIS,0.40455858525,40%,P1/e3_claim_spread.csv,CS_med,"ba=NYIS, bdg2, 4 h, 10%/10%, median 2019-2022",exploratory
+\csDERCO,0.1828280984,18%,P1/e3_claim_spread.csv,CS_med,"ba=ERCO, bdg2, 4 h, 10%/10%, median 2019-2022",exploratory
+\csDPJM,0.2643776165,26%,P1/e3_claim_spread.csv,CS_med,"ba=PJM, bdg2, 4 h, 10%/10%, median 2019-2022",exploratory
+\csDSWPP,0.092401800295,9%,P1/e3_claim_spread.csv,CS_med,"ba=SWPP, bdg2, 4 h, 10%/10%, median 2019-2022",exploratory
+\csDPACE,0.44756484360000004,45%,P1/e3_claim_spread.csv,CS_med,"ba=PACE, bdg2, 4 h, 10%/10%, median 2019-2022",exploratory
+\gThreeMin,0.8630311453,0.86,P1/e2_decomp_level.csv,ES,min over BA of median 2019-2022,exploratory
+\estDERCO,0.27430485969999996,0.27,P1/e2_decomp_timing.csv,ES_T,"ba=ERCO, median 2019-2022",exploratory
+\estDPJM,0.38754283754999996,0.39,P1/e2_decomp_timing.csv,ES_T,"ba=PJM, median 2019-2022",exploratory
+\estDMISO,0.44173056615,0.44,P1/e2_decomp_timing.csv,ES_T,"ba=MISO, median 2019-2022",exploratory
+\estDSWPP,0.2200225207,0.22,P1/e2_decomp_timing.csv,ES_T,"ba=SWPP, median 2019-2022",exploratory
+\ecBPAT,0.79188449485,79%,P1/e2_decomp_level.csv,c_gen_data,"ba=BPAT, median 2019-2022 (share of core mean)",exploratory
+\eaBPAT,0.260131547,26%,P1/e2_decomp_level.csv,a_basis,"ba=BPAT, median 2019-2022",exploratory
+\eaLDWP,-0.3092291284,−31%,P1/e2_decomp_level.csv,a_basis,"ba=LDWP, median 2019-2022",exploratory
+\centLo,0.57,57%,P1/e2_plants.md,§3 Phần L_gen giải thích,"BPAT years ['2019', '2020', '2021', '2022']",exploratory
+\centHi,0.75,75%,P1/e2_plants.md,§3 Phần L_gen giải thích,BPAT max,exploratory
+\gTwoFlat,7,7,P1/gates_p1.csv,pass,G2 flat/10%/thr10,exploratory
+\gTwoShift,7,7,P1/gates_p1.csv,pass,G2 bdg2/20%/thr10,exploratory
+\gTwoThr,6,6,P1/gates_p1.csv,pass,G2 bdg2/10%/thr25,exploratory
+\aOneK,0,0,P1b/a1_fixed_factor.csv,closure_S3h,"4 h, raw, excl level_check_fail; median >= 0.5",exploratory
+\aOneN,9,9,P1b/a1_fixed_factor.csv,ba,BAs with valid years,exploratory
+\aOneMax,0.39278006894999995,39%,P1b/a1_fixed_factor.csv,closure_S3h,max over BA,exploratory
+\aOneMaxBA,"""LDWP""",LDWP,P1b/a1_fixed_factor.csv,ba,argmax,exploratory
+\aTwoK,6,6,P1b/a2_methods_survey.md,Kết luận A2,fixed-factor sources,exploratory
+\aTwoN,10,10,P1b/a2_methods_survey.md,bảng,sources surveyed,exploratory
+\adPctDisc,0.0037802352375,0.4%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, set in ['discovery']; median over BA-years",descriptive
+\adPctIQRDisc,"[0.0012386460535, 0.0062041376495]",0.1%--0.6%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, ['discovery']; q25-q75",descriptive
+\adKgDisc,8.63426199,9,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['discovery']; median",descriptive
+\adKgIQRDisc,"[5.13270471175, 16.14702102]",5--16,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['discovery']; q25-q75",descriptive
+\adNDisc,40,40,P3/abs_disagreement.csv,rows,"bdg2, 4 h, ['discovery']",descriptive
+\adPctA,0.0025467421315,0.3%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, set in ['a']; median over BA-years",descriptive
+\adPctIQRA,"[0.0016946532077499999, 0.009934285274249999]",0.2%--1.0%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, ['a']; q25-q75",descriptive
+\adKgA,8.0384563565,8,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['a']; median",descriptive
+\adKgIQRA,"[5.701228583000001, 17.526076314999997]",6--18,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['a']; q25-q75",descriptive
+\adNA,10,10,P3/abs_disagreement.csv,rows,"bdg2, 4 h, ['a']",descriptive
+\adPctB,0.0035391644730000003,0.4%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, set in ['b']; median over BA-years",descriptive
+\adPctIQRB,"[0.00189492269975, 0.007181580567000001]",0.2%--0.7%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, ['b']; q25-q75",descriptive
+\adKgB,12.659107259999999,13,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['b']; median",descriptive
+\adKgIQRB,"[8.73428861475, 20.86302166]",9--21,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['b']; q25-q75",descriptive
+\adNB,148,148,P3/abs_disagreement.csv,rows,"bdg2, 4 h, ['b']",descriptive
+\adPctAll,0.0035391644730000003,0.4%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, set in ['discovery', 'a', 'b']; median over BA-years",descriptive
+\adPctIQRAll,"[0.0017427949082500001, 0.007186952997]",0.2%--0.7%,P3/abs_disagreement.csv,AD_pctE_med,"bdg2, 4 h, ['discovery', 'a', 'b']; q25-q75",descriptive
+\adKgAll,11.234993405,11,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['discovery', 'a', 'b']; median",descriptive
+\adKgIQRAll,"[7.2799525385, 19.053788205]",7--19,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"bdg2, 4 h, ['discovery', 'a', 'b']; q25-q75",descriptive
+\adNAll,198,198,P3/abs_disagreement.csv,rows,"bdg2, 4 h, ['discovery', 'a', 'b']",descriptive
+\adCSPGE,3.577110672,358%,P3/abs_disagreement.csv,CS_med_recomputed,"ba=PGE, bdg2, 4 h, median over valid years",descriptive
+\adPctPGE,0.005787844618,0.6%,P3/abs_disagreement.csv,AD_pctE_med,"ba=PGE, bdg2, 4 h, median",descriptive
+\adKgPGE,17.23479309,17,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"ba=PGE, bdg2, 4 h, median",descriptive
+\adBenPGE,0.004470976849,0.4%,P3/abs_disagreement.csv,benefit_best_pct_E,"ba=PGE, bdg2, 4 h, median",descriptive
+\adPctRankPGE,0.6919191919191919,69%,P3/abs_disagreement.csv,AD_pctE_med,share of all BA-years below PGE median,descriptive
+\adCSPSEI,3.476872754,348%,P3/abs_disagreement.csv,CS_med_recomputed,"ba=PSEI, bdg2, 4 h, median over valid years",descriptive
+\adPctPSEI,0.0065199243684999995,0.7%,P3/abs_disagreement.csv,AD_pctE_med,"ba=PSEI, bdg2, 4 h, median",descriptive
+\adKgPSEI,16.26864499,16,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"ba=PSEI, bdg2, 4 h, median",descriptive
+\adBenPSEI,0.005627435669500001,0.6%,P3/abs_disagreement.csv,benefit_best_pct_E,"ba=PSEI, bdg2, 4 h, median",descriptive
+\adPctRankPSEI,0.7272727272727273,73%,P3/abs_disagreement.csv,AD_pctE_med,share of all BA-years below PSEI median,descriptive
+\adCSSEC,3.337541146,334%,P3/abs_disagreement.csv,CS_med_recomputed,"ba=SEC, bdg2, 4 h, median over valid years",descriptive
+\adPctSEC,0.001298102437,0.1%,P3/abs_disagreement.csv,AD_pctE_med,"ba=SEC, bdg2, 4 h, median",descriptive
+\adKgSEC,8.683963317,9,P3/abs_disagreement.csv,AD_kg_per_MWh_shifted_med,"ba=SEC, bdg2, 4 h, median",descriptive
+\adBenSEC,0.0009757582568,0.1%,P3/abs_disagreement.csv,benefit_best_pct_E,"ba=SEC, bdg2, 4 h, median",descriptive
+\adPctRankSEC,0.12626262626262627,13%,P3/abs_disagreement.csv,AD_pctE_med,share of all BA-years below SEC median,descriptive
+\adCheck,0.0,0e+00,P3/abs_disagreement_checks.csv,max_abs_dev,max,descriptive
+\adCheckPass,true,True,P3/abs_disagreement_checks.csv,pass_1e-10,all,descriptive
+[table] si_ba_list.tex,generated,,P2/exclusions.csv + P2/ba_timezones.csv + P2/h1_b.csv,"set, ba, tz, excluded, thermal_share","groupby set, ba",confirmatory
+[table] si_exclusions.tex,generated,,P2/exclusions.csv,"reason flags, year",excluded == True,confirmatory
+[table] si_excl_bpat_ldwp.tex,generated,,P2/hypotheses_summary.csv,"value, ci95_wilson",subset contains excl,descriptive
+[table] si_closure.tex,generated,,P2/secondary_a1_closure.csv,closure_*,all rows,descriptive
+[table] si_theta.tex,generated,,P2/secondary_theta.csv,"median, cv, range_pp",size >= 3,descriptive
+[table] si_absdis.tex,generated,,P3/abs_disagreement_summary.csv,"AD_*, CS_med_med, benefit","level=ba, bdg2, 4 h",descriptive
+[figure] fig2_cs_by_ba,generated,,P1/e3_claim_spread.csv + P2/h1_a.csv + P2/h1_b_years.csv + P2/h1_b.csv,CS_med_2h/4h/6h,"bdg2, 10%/10%",exploratory + confirmatory
+[figure] fig3_decomposition,generated,,P2/h3.csv + P2/secondary_a1_closure.csv,"ES, ES_T, closure_S3h_med",all BAs,confirmatory + descriptive
+[figure] fig4_m1_cells,generated,,P2/secondary_m1.csv + P2/exclusions.csv,cell,valid BA-years,descriptive
+[figure] figS1_s7_vs_core,generated,,P2/secondary_s7.csv,"mu_*, S7g_*, T_core",status ok,descriptive
+[figure] toc,generated,,P2/h1_b_years.csv + P2/h1_b.csv,CS_med_4h,in_denominator,confirmatory

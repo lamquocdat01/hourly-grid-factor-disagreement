@@ -1,0 +1,16 @@
+# EXPLORATORY (kham pha) - supplementary, not in DESIGN; alternative timing axis 1 - tau_min
+subset,kind,years,spearman,n
+all10,adjacent_1-tau,2019-2020,0.4498501023,10
+all10,adjacent_1-tau,2020-2021,0.3818181818,10
+all10,adjacent_1-tau,2021-2022,0.5515151515,10
+all10,cross_L_1-tau,2019,0.2553203283,10
+all10,cross_L_1-tau,2020,0.4909090909,10
+all10,cross_L_1-tau,2021,0.05454545455,10
+all10,cross_L_1-tau,2022,0.2606060606,10
+excl_BPAT_LDWP,adjacent_1-tau,2019-2020,0.7305520198,8
+excl_BPAT_LDWP,adjacent_1-tau,2020-2021,0.5238095238,8
+excl_BPAT_LDWP,adjacent_1-tau,2021-2022,0.619047619,8
+excl_BPAT_LDWP,cross_L_1-tau,2019,0.2275489898,8
+excl_BPAT_LDWP,cross_L_1-tau,2020,0.380952381,8
+excl_BPAT_LDWP,cross_L_1-tau,2021,0.04761904762,8
+excl_BPAT_LDWP,cross_L_1-tau,2022,0.1428571429,8
